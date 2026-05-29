@@ -1,0 +1,4206 @@
+[
+    {
+        "unit_id": 1,
+        "unit_name": "Discrete Structures and Optimization",
+        "description": "Sets, relations, functions, mathematical logic, graph theory, combinatorics, linear programming",
+        "priority": "HIGH",
+        "avg_questions": "5-6",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P2-U1-2021-Q1",
+                        "question": "Let A = {1,2,3,4} and R = {(1,1),(1,2),(2,2),(2,3),(3,3),(3,4),(4,4)}. Which of the following properties does R satisfy?",
+                        "options": [
+                            "Reflexive only",
+                            "Transitive only",
+                            "Reflexive and transitive",
+                            "Reflexive, symmetric and transitive"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Reflexive and transitive",
+                        "topic": "Relations",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U1-2021-Q2",
+                        "question": "The number of edges in a complete graph K_n is:",
+                        "options": [
+                            "n(n-1)",
+                            "n(n-1)/2",
+                            "n^2",
+                            "n log n"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "n(n-1)/2",
+                        "topic": "Graph theory",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U1-2021-Q3",
+                        "question": "In propositional logic, (P → Q) is logically equivalent to:",
+                        "options": [
+                            "P ∧ ¬Q",
+                            "¬P ∨ Q",
+                            "P ∨ ¬Q",
+                            "¬P ∧ Q"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "¬P ∨ Q",
+                        "topic": "Mathematical logic",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U1-2021-Q4",
+                        "question": "A graph G has 10 vertices and 15 edges. What is the sum of degrees of all vertices?",
+                        "options": [
+                            "15",
+                            "20",
+                            "30",
+                            "25"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "30",
+                        "topic": "Graph theory",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U1-2021-Q5",
+                        "question": "The maximum number of comparisons needed to sort 8 elements using merge sort is:",
+                        "options": [
+                            "24",
+                            "32",
+                            "12",
+                            "16"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "24",
+                        "topic": "Complexity analysis",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U1-2021-Q6",
+                        "question": "Which of the following is a tautology?",
+                        "options": [
+                            "(P ∧ Q) → P",
+                            "P → (P ∧ Q)",
+                            "(P → Q) ∧ (Q → P)",
+                            "P → ¬P"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "(P ∧ Q) → P",
+                        "topic": "Mathematical logic",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P2-U1-2022-Q1",
+                        "question": "In a group of 6 people, each person is either a friend or enemy of every other person. The pigeonhole principle guarantees:",
+                        "options": [
+                            "At least 3 mutual friends or 3 mutual enemies",
+                            "Exactly 3 mutual friends",
+                            "At most 3 mutual enemies",
+                            "2 mutual friends and 2 mutual enemies"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "At least 3 mutual friends or 3 mutual enemies",
+                        "topic": "Combinatorics",
+                        "difficulty": "Hard"
+                    },
+                    {
+                        "q_id": "P2-U1-2022-Q2",
+                        "question": "The value of the Boolean expression (x + y)(x + z) in Boolean algebra is:",
+                        "options": [
+                            "x + yz",
+                            "x + y + z",
+                            "xy + z",
+                            "xyz"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "x + yz",
+                        "topic": "Boolean algebra",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U1-2022-Q3",
+                        "question": "A connected planar graph has 20 vertices and each vertex has degree 3. How many regions does it have?",
+                        "options": [
+                            "10",
+                            "12",
+                            "8",
+                            "15"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "12",
+                        "topic": "Graph theory",
+                        "difficulty": "Hard"
+                    },
+                    {
+                        "q_id": "P2-U1-2022-Q4",
+                        "question": "The recurrence relation T(n) = 2T(n/2) + n solves to:",
+                        "options": [
+                            "O(n)",
+                            "O(n log n)",
+                            "O(n^2)",
+                            "O(log n)"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "O(n log n)",
+                        "topic": "Recurrence relations",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U1-2022-Q5",
+                        "question": "How many different Hamiltonian cycles exist in a complete graph K_5 (up to rotation direction)?",
+                        "options": [
+                            "60",
+                            "24",
+                            "12",
+                            "6"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "12",
+                        "topic": "Graph theory",
+                        "difficulty": "Hard"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "June 2023",
+                "questions": [
+                    {
+                        "q_id": "P2-U1-2023-Q1",
+                        "question": "The number of onto (surjective) functions from a set of 4 elements to a set of 2 elements is:",
+                        "options": [
+                            "16",
+                            "14",
+                            "8",
+                            "12"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "14",
+                        "topic": "Functions",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U1-2023-Q2",
+                        "question": "In a Boolean algebra, the dual of the expression x + x = x is:",
+                        "options": [
+                            "x · x = x",
+                            "x · 0 = 0",
+                            "x + 1 = 1",
+                            "x · x = 0"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "x · x = x",
+                        "topic": "Boolean algebra",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U1-2023-Q3",
+                        "question": "What is the maximum number of leaves in a binary tree of height 4?",
+                        "options": [
+                            "8",
+                            "16",
+                            "15",
+                            "32"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "16",
+                        "topic": "Trees",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U1-2023-Q4",
+                        "question": "For an undirected graph, the sum of degrees of all vertices is 24. How many edges does the graph have?",
+                        "options": [
+                            "24",
+                            "12",
+                            "48",
+                            "6"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "12",
+                        "topic": "Graph theory",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U1-2023-Q5",
+                        "question": "In a linear programming problem, if the feasible region is unbounded, the optimal solution:",
+                        "options": [
+                            "Always exists",
+                            "May or may not exist",
+                            "Never exists",
+                            "Is always at origin"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "May or may not exist",
+                        "topic": "Linear programming",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U1-2023-Q6",
+                        "question": "The number of ways to choose 3 cards from a deck of 52 cards such that all are of same suit is:",
+                        "options": [
+                            "4 × C(13,3)",
+                            "52 × C(3,1)",
+                            "C(52,3)",
+                            "13 × C(4,3)"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "4 × C(13,3)",
+                        "topic": "Combinatorics",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P2-U1-2024-Q1",
+                        "question": "Which of the following is NOT a valid recurrence relation that solves to O(n log n)?",
+                        "options": [
+                            "T(n) = T(n/2) + n",
+                            "T(n) = 2T(n/2) + n",
+                            "T(n) = 2T(n/2) + n log n",
+                            "T(n) = T(n/2) + n log n"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "T(n) = T(n/2) + n",
+                        "topic": "Recurrence relations",
+                        "difficulty": "Hard"
+                    },
+                    {
+                        "q_id": "P2-U1-2024-Q2",
+                        "question": "A propositional formula is valid if it evaluates to true for:",
+                        "options": [
+                            "At least one assignment",
+                            "All assignments",
+                            "No assignment",
+                            "At least half of all assignments"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "All assignments",
+                        "topic": "Mathematical logic",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U1-2024-Q3",
+                        "question": "In a planar graph, if v = 6, e = 12, and r = 8, which of Euler's formula holds?",
+                        "options": [
+                            "v - e + r = 2",
+                            "v - e + r = 1",
+                            "v + e - r = 2",
+                            "e - v + r = 2"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "v - e + r = 2",
+                        "topic": "Graph theory",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U1-2024-Q4",
+                        "question": "The chromatic number of a bipartite graph with at least one edge is:",
+                        "options": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "2",
+                        "topic": "Graph theory",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U1-2024-Q5",
+                        "question": "The maximum value of z = 3x + 4y subject to x + 2y ≤ 8, 2x + y ≤ 8, x,y ≥ 0 is:",
+                        "options": [
+                            "16",
+                            "14",
+                            "12",
+                            "18"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "16",
+                        "topic": "Linear programming",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U1-2024-Q6",
+                        "question": "Let |A| = m and |B| = n. The number of relations from A to B is:",
+                        "options": [
+                            "m × n",
+                            "2^(m×n)",
+                            "m^n",
+                            "n^m"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "2^(m×n)",
+                        "topic": "Relations",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P2-U1-2025-Q1",
+                        "question": "The number of spanning trees of a complete graph K_4 is:",
+                        "options": [
+                            "16",
+                            "8",
+                            "4",
+                            "12"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "16",
+                        "topic": "Graph theory",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U1-2025-Q2",
+                        "question": "Which logical connective has the highest precedence?",
+                        "options": [
+                            "∨ (OR)",
+                            "∧ (AND)",
+                            "→ (implication)",
+                            "¬ (negation)"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "¬ (negation)",
+                        "topic": "Mathematical logic",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U1-2025-Q3",
+                        "question": "What is the sum of the series 1 + 2 + 4 + 8 + ... + 1024?",
+                        "options": [
+                            "2047",
+                            "2048",
+                            "1023",
+                            "4095"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "2047",
+                        "topic": "Series",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U1-2025-Q4",
+                        "question": "The number of non-isomorphic groups of order 4 is:",
+                        "options": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "2",
+                        "topic": "Group theory",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U1-2025-Q5",
+                        "question": "In a distributive lattice, which distributive law holds?",
+                        "options": [
+                            "a ∧ (b ∨ c) = (a ∧ b) ∨ (a ∧ c)",
+                            "a ∨ (b ∧ c) = (a ∨ b) ∨ (a ∧ c)",
+                            "a ∧ b = b ∨ a",
+                            "a ∨ a = a ∧ a"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "a ∧ (b ∨ c) = (a ∧ b) ∨ (a ∧ c)",
+                        "topic": "Lattice theory",
+                        "difficulty": "Medium"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 2,
+        "unit_name": "Computer System Architecture",
+        "description": "Digital logic, CPU architecture, memory hierarchy, I/O, pipelining, ALU, control unit",
+        "priority": "HIGH",
+        "avg_questions": "5-6",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P2-U2-2021-Q1",
+                        "question": "Which addressing mode uses the instruction to contain the operand?",
+                        "options": [
+                            "Register addressing",
+                            "Immediate addressing",
+                            "Direct addressing",
+                            "Indexed addressing"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Immediate addressing",
+                        "topic": "Addressing modes",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U2-2021-Q2",
+                        "question": "In IEEE 754 single-precision floating point, the mantissa occupies how many bits?",
+                        "options": [
+                            "23",
+                            "24",
+                            "8",
+                            "11"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "23",
+                        "topic": "Floating point representation",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U2-2021-Q3",
+                        "question": "Pipelining improves CPU performance by:",
+                        "options": [
+                            "Reducing clock cycle time",
+                            "Increasing clock speed",
+                            "Overlapping instruction execution",
+                            "Reducing memory access time"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Overlapping instruction execution",
+                        "topic": "Pipelining",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U2-2021-Q4",
+                        "question": "In a virtual memory system with 4 frames, using FIFO page replacement for the reference string 1,2,3,4,1,2,5,1,2,3,4,5, how many page faults occur?",
+                        "options": [
+                            "9",
+                            "10",
+                            "8",
+                            "12"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "10",
+                        "topic": "Page replacement",
+                        "difficulty": "Hard"
+                    },
+                    {
+                        "q_id": "P2-U2-2021-Q5",
+                        "question": "The 2's complement representation of -17 in 8 bits is:",
+                        "options": [
+                            "11101111",
+                            "11101110",
+                            "00010001",
+                            "11101100"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "11101111",
+                        "topic": "Number representation",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P2-U2-2022-Q1",
+                        "question": "A cache memory has an access time of 10 ns and main memory access time is 100 ns. If the hit ratio is 0.9, what is the average memory access time?",
+                        "options": [
+                            "19 ns",
+                            "20 ns",
+                            "15 ns",
+                            "28 ns"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "19 ns",
+                        "topic": "Cache memory",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U2-2022-Q2",
+                        "question": "Which of the following is a non-volatile memory?",
+                        "options": [
+                            "SRAM",
+                            "DRAM",
+                            "Flash memory",
+                            "Cache"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Flash memory",
+                        "topic": "Memory hierarchy",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U2-2022-Q3",
+                        "question": "In a DMA transfer, which device controls the bus during data transfer?",
+                        "options": [
+                            "CPU",
+                            "DMA controller",
+                            "I/O processor",
+                            "Memory controller"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "DMA controller",
+                        "topic": "DMA",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U2-2022-Q4",
+                        "question": "The number of address lines required to address 64 KB of memory is:",
+                        "options": [
+                            "14",
+                            "15",
+                            "16",
+                            "17"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "16",
+                        "topic": "Memory addressing",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U2-2022-Q5",
+                        "question": "Which hazard occurs when an instruction depends on the result of a previous instruction still in the pipeline?",
+                        "options": [
+                            "Structural hazard",
+                            "Data hazard",
+                            "Control hazard",
+                            "Resource hazard"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Data hazard",
+                        "topic": "Pipeline hazards",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U2-2022-Q6",
+                        "question": "In Booth's multiplication algorithm, when the current bit pair is 10, the operation performed is:",
+                        "options": [
+                            "Add multiplicand",
+                            "Subtract multiplicand",
+                            "No operation",
+                            "Shift only"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Subtract multiplicand",
+                        "topic": "Booth's algorithm",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "June 2023",
+                "questions": [
+                    {
+                        "q_id": "P2-U2-2023-Q1",
+                        "question": "A 4-way set-associative cache has 32 KB capacity with 64-byte block size. If the address is 32 bits, how many bits are used for the tag?",
+                        "options": [
+                            "16",
+                            "18",
+                            "20",
+                            "22"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "20",
+                        "topic": "Cache mapping",
+                        "difficulty": "Hard"
+                    },
+                    {
+                        "q_id": "P2-U2-2023-Q2",
+                        "question": "In interrupt-driven I/O, the CPU is notified of I/O completion by:",
+                        "options": [
+                            "Polling",
+                            "An interrupt signal",
+                            "DMA",
+                            "Programmed I/O"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "An interrupt signal",
+                        "topic": "I/O techniques",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U2-2023-Q3",
+                        "question": "The (A + B)(A + C) in Boolean algebra simplifies to:",
+                        "options": [
+                            "A + BC",
+                            "AB + C",
+                            "A + B + C",
+                            "ABC"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "A + BC",
+                        "topic": "Boolean algebra",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U2-2023-Q4",
+                        "question": "A ripple carry adder has a delay proportional to:",
+                        "options": [
+                            "O(1)",
+                            "O(log n)",
+                            "O(n)",
+                            "O(n^2)"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "O(n)",
+                        "topic": "Adder circuits",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U2-2023-Q5",
+                        "question": "In a fully associative cache, a block from main memory can be placed in:",
+                        "options": [
+                            "Only one specific cache line",
+                            "A specific set of cache lines",
+                            "Any cache line",
+                            "The fastest cache line"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Any cache line",
+                        "topic": "Cache mapping",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P2-U2-2024-Q1",
+                        "question": "The size of the MAR (Memory Address Register) for a 16 GB RAM system is:",
+                        "options": [
+                            "32 bits",
+                            "34 bits",
+                            "36 bits",
+                            "64 bits"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "34 bits",
+                        "topic": "CPU registers",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U2-2024-Q2",
+                        "question": "Which CPU scheduling algorithm can cause starvation?",
+                        "options": [
+                            "Round Robin",
+                            "FCFS",
+                            "SJF",
+                            "Multilevel feedback queue"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "SJF",
+                        "topic": "CPU scheduling",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U2-2024-Q3",
+                        "question": "A processor has a clock rate of 2 GHz and CPI of 1.5. What is its MIPS rating?",
+                        "options": [
+                            "1333",
+                            "2000",
+                            "1500",
+                            "1000"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "1333",
+                        "topic": "CPU performance",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U2-2024-Q4",
+                        "question": "Which bus connects the CPU to the main memory?",
+                        "options": [
+                            "I/O bus",
+                            "System bus",
+                            "Expansion bus",
+                            "USB"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "System bus",
+                        "topic": "Bus architecture",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U2-2024-Q5",
+                        "question": "The microprogrammed control unit is generally slower than hardwired control because:",
+                        "options": [
+                            "It uses more logic gates",
+                            "It requires memory access for each instruction",
+                            "It has fewer states",
+                            "It doesn't support pipelining"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "It requires memory access for each instruction",
+                        "topic": "Control unit design",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U2-2024-Q6",
+                        "question": "In a virtual memory system, the TLB (Translation Lookaside Buffer) is used to:",
+                        "options": [
+                            "Store page tables in main memory",
+                            "Cache recently used page table entries",
+                            "Store the entire page table",
+                            "Replace the page table"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Cache recently used page table entries",
+                        "topic": "Virtual memory",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P2-U2-2025-Q1",
+                        "question": "The number of comparators required in an 8-bit flash ADC is:",
+                        "options": [
+                            "8",
+                            "16",
+                            "128",
+                            "255"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "255",
+                        "topic": "ADC/DAC",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U2-2025-Q2",
+                        "question": "Which flip-flop is also known as a delay flip-flop?",
+                        "options": [
+                            "SR flip-flop",
+                            "JK flip-flop",
+                            "D flip-flop",
+                            "T flip-flop"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "D flip-flop",
+                        "topic": "Flip-flops",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U2-2025-Q3",
+                        "question": "The number of select lines for a 16:1 multiplexer is:",
+                        "options": [
+                            "2",
+                            "4",
+                            "8",
+                            "16"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "4",
+                        "topic": "Multiplexers",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U2-2025-Q4",
+                        "question": "In SRAM, each bit is typically stored using:",
+                        "options": [
+                            "A capacitor",
+                            "A flip-flop (6 transistors)",
+                            "A magnetic core",
+                            "A single transistor"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "A flip-flop (6 transistors)",
+                        "topic": "SRAM",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U2-2025-Q5",
+                        "question": "Write-through cache policy means:",
+                        "options": [
+                            "Data is written only to cache",
+                            "Data is written simultaneously to cache and main memory",
+                            "Data is written to main memory only on eviction",
+                            "Data is never written to cache"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Data is written simultaneously to cache and main memory",
+                        "topic": "Cache write policies",
+                        "difficulty": "Easy"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 3,
+        "unit_name": "Programming Languages and Computer Graphics",
+        "description": "C, C++, Java, Python, OOP, graphics primitives, transformations, clipping, shading",
+        "priority": "HIGH",
+        "avg_questions": "5-6",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P2-U3-2021-Q1",
+                        "question": "In C language, what is the output of: printf(\"%d\", sizeof('A'));",
+                        "options": [
+                            "1",
+                            "2",
+                            "4",
+                            "Compiler dependent"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "4",
+                        "topic": "C language",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U3-2021-Q2",
+                        "question": "Which type of inheritance in Java is NOT directly supported?",
+                        "options": [
+                            "Single inheritance",
+                            "Multilevel inheritance",
+                            "Multiple inheritance using classes",
+                            "Hierarchical inheritance"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Multiple inheritance using classes",
+                        "topic": "OOP concepts",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U3-2021-Q3",
+                        "question": "In Breseham's circle drawing algorithm, the initial decision parameter for a circle of radius r centered at origin is:",
+                        "options": [
+                            "5/4 - r",
+                            "3 - 2r",
+                            "r - 5/4",
+                            "2 - r"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "5/4 - r",
+                        "topic": "Computer graphics",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U3-2021-Q4",
+                        "question": "In Python, which data type is immutable?",
+                        "options": [
+                            "list",
+                            "set",
+                            "tuple",
+                            "dictionary"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "tuple",
+                        "topic": "Python",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U3-2021-Q5",
+                        "question": "The painter's algorithm in computer graphics is used for:",
+                        "options": [
+                            "Line drawing",
+                            "Hidden surface removal",
+                            "Shading",
+                            "Clipping"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Hidden surface removal",
+                        "topic": "Computer graphics",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U3-2021-Q6",
+                        "question": "In C++, a virtual function declared with '= 0' is called:",
+                        "options": [
+                            "A virtual function",
+                            "A pure virtual function",
+                            "An abstract function",
+                            "A concrete function"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "A pure virtual function",
+                        "topic": "OOP concepts",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P2-U3-2022-Q1",
+                        "question": "Which of the following is a homogeneous coordinate in 2D graphics for point (x, y)?",
+                        "options": [
+                            "(x, y, 0)",
+                            "(x, y, 1)",
+                            "(x, y, y)",
+                            "(1, x, y)"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "(x, y, 1)",
+                        "topic": "Computer graphics",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U3-2022-Q2",
+                        "question": "In C, the storage class 'static' inside a function means the variable:",
+                        "options": [
+                            "Is visible to all files",
+                            "Retains value between function calls",
+                            "Is stored in heap",
+                            "Cannot be changed"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Retains value between function calls",
+                        "topic": "C language",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U3-2022-Q3",
+                        "question": "Z-buffer algorithm is used for:",
+                        "options": [
+                            "Curve generation",
+                            "Hidden surface removal",
+                            "Transformation",
+                            "Scan conversion"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Hidden surface removal",
+                        "topic": "Computer graphics",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U3-2022-Q4",
+                        "question": "Which UML diagram shows the flow of control from activity to activity?",
+                        "options": [
+                            "Class diagram",
+                            "Use case diagram",
+                            "Activity diagram",
+                            "Sequence diagram"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Activity diagram",
+                        "topic": "Software design",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U3-2022-Q5",
+                        "question": "In Java, the 'final' keyword when applied to a class means:",
+                        "options": [
+                            "The class has only final methods",
+                            "The class cannot be instantiated",
+                            "The class cannot be inherited",
+                            "The class cannot have static methods"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "The class cannot be inherited",
+                        "topic": "OOP concepts",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "June 2023",
+                "questions": [
+                    {
+                        "q_id": "P2-U3-2023-Q1",
+                        "question": "Sutherland-Hodgman algorithm is used for:",
+                        "options": [
+                            "Line clipping",
+                            "Polygon clipping",
+                            "Curve clipping",
+                            "Point clipping"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Polygon clipping",
+                        "topic": "Computer graphics",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U3-2023-Q2",
+                        "question": "In object-oriented programming, encapsulation refers to:",
+                        "options": [
+                            "Ability to take multiple forms",
+                            "Hiding internal details and exposing only necessary interfaces",
+                            "Creating objects from classes",
+                            "Inheriting properties from base class"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Hiding internal details and exposing only necessary interfaces",
+                        "topic": "OOP concepts",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U3-2023-Q3",
+                        "question": "The DDA algorithm for line drawing uses:",
+                        "options": [
+                            "Only integer arithmetic",
+                            "Floating point arithmetic",
+                            "Only multiplication",
+                            "No calculation steps"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Floating point arithmetic",
+                        "topic": "Computer graphics",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U3-2023-Q4",
+                        "question": "In Python, which statement is used to create an empty class?",
+                        "options": [
+                            "class Empty: pass",
+                            "class Empty: None",
+                            "class Empty()",
+                            "def class Empty:"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "class Empty: pass",
+                        "topic": "Python",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U3-2023-Q5",
+                        "question": "What type of transformation is NOT an affine transformation?",
+                        "options": [
+                            "Translation",
+                            "Rotation",
+                            "Perspective projection",
+                            "Scaling"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Perspective projection",
+                        "topic": "Computer graphics",
+                        "difficulty": "Hard"
+                    },
+                    {
+                        "q_id": "P2-U3-2023-Q6",
+                        "question": "In C++, the operator that cannot be overloaded is:",
+                        "options": [
+                            "+",
+                            "::",
+                            "[]",
+                            "()"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "::",
+                        "topic": "C++",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P2-U3-2024-Q1",
+                        "question": "In the midpoint ellipse algorithm, the decision parameter is based on:",
+                        "options": [
+                            "The slope of the ellipse",
+                            "The ellipse equation f(x, y) = b²x² + a²y² - a²b²",
+                            "The distance from origin",
+                            "The radius of the ellipse"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "The ellipse equation f(x, y) = b²x² + a²y² - a²b²",
+                        "topic": "Computer graphics",
+                        "difficulty": "Hard"
+                    },
+                    {
+                        "q_id": "P2-U3-2024-Q2",
+                        "question": "Which of the following languages uses a virtual machine for execution?",
+                        "options": [
+                            "C",
+                            "C++",
+                            "Java",
+                            "FORTRAN"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Java",
+                        "topic": "Programming languages",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U3-2024-Q3",
+                        "question": "In 3D graphics, the perspective transformation maps what to a point?",
+                        "options": [
+                            "A plane",
+                            "A point",
+                            "A line",
+                            "A set of parallel lines converging at a vanishing point"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "A set of parallel lines converging at a vanishing point",
+                        "topic": "Computer graphics",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U3-2024-Q4",
+                        "question": "Dynamic binding in OOP is also known as:",
+                        "options": [
+                            "Early binding",
+                            "Late binding",
+                            "Static binding",
+                            "Compile-time binding"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Late binding",
+                        "topic": "OOP concepts",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U3-2024-Q5",
+                        "question": "Which clipping algorithm uses parametric line representation?",
+                        "options": [
+                            "Cohen-Sutherland",
+                            "Liang-Barsky",
+                            "Sutherland-Hodgman",
+                            "Weiler-Atherton"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Liang-Barsky",
+                        "topic": "Computer graphics",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P2-U3-2025-Q1",
+                        "question": "Bezier curves in computer graphics are defined by:",
+                        "options": [
+                            "Control points and blending functions",
+                            "Only endpoints",
+                            "Interpolation of all points",
+                            "Random splines"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Control points and blending functions",
+                        "topic": "Computer graphics",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U3-2025-Q2",
+                        "question": "In C language, what is the output of: int a = 5; printf(\"%d %d\", a++, ++a);",
+                        "options": [
+                            "5 7",
+                            "5 6",
+                            "6 6",
+                            "Compiler dependent / undefined behavior"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "Compiler dependent / undefined behavior",
+                        "topic": "C language",
+                        "difficulty": "Hard"
+                    },
+                    {
+                        "q_id": "P2-U3-2025-Q3",
+                        "question": "Phong shading model computes:",
+                        "options": [
+                            "Only ambient light",
+                            "Specular reflection only",
+                            "Ambient, diffuse, and specular reflection",
+                            "Only diffuse reflection"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Ambient, diffuse, and specular reflection",
+                        "topic": "Computer graphics",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U3-2025-Q4",
+                        "question": "In Java, which collection class implements a dynamic array?",
+                        "options": [
+                            "LinkedList",
+                            "ArrayList",
+                            "HashSet",
+                            "TreeMap"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "ArrayList",
+                        "topic": "Java",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U3-2025-Q5",
+                        "question": "The Coons patch is used for:",
+                        "options": [
+                            "Surface representation",
+                            "Line drawing",
+                            "Polygon filling",
+                            "Solid modeling"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Surface representation",
+                        "topic": "Computer graphics",
+                        "difficulty": "Hard"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 4,
+        "unit_name": "Database Management Systems",
+        "description": "ER model, relational model, SQL, normalization, transactions, concurrency, indexing",
+        "priority": "VERY HIGH",
+        "avg_questions": "6-7",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P2-U4-2021-Q1",
+                        "question": "Which normal form deals with multivalued dependencies?",
+                        "options": [
+                            "1NF",
+                            "2NF",
+                            "3NF",
+                            "4NF"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "4NF",
+                        "topic": "Normalization",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U4-2021-Q2",
+                        "question": "In SQL, the command used to remove all rows from a table but retain its structure is:",
+                        "options": [
+                            "DELETE",
+                            "DROP",
+                            "TRUNCATE",
+                            "REMOVE"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "TRUNCATE",
+                        "topic": "SQL",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U4-2021-Q3",
+                        "question": "In a B+ tree, all data pointers are present in:",
+                        "options": [
+                            "Internal nodes",
+                            "Leaf nodes only",
+                            "Root node",
+                            "All nodes"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Leaf nodes only",
+                        "topic": "Indexing",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U4-2021-Q4",
+                        "question": "Which property of a transaction ensures that either all operations are executed or none?",
+                        "options": [
+                            "Consistency",
+                            "Isolation",
+                            "Durability",
+                            "Atomicity"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "Atomicity",
+                        "topic": "Transaction management",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U4-2021-Q5",
+                        "question": "Consider a relation R(A,B,C,D) with FD {A→B, B→C, C→D}. The candidate key is:",
+                        "options": [
+                            "AB",
+                            "A",
+                            "BC",
+                            "ABC"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "A",
+                        "topic": "Functional dependencies",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U4-2021-Q6",
+                        "question": "In E-R diagram, a weak entity set is represented by:",
+                        "options": [
+                            "Single rectangle",
+                            "Double rectangle",
+                            "Diamond",
+                            "Ellipse"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Double rectangle",
+                        "topic": "ER model",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P2-U4-2022-Q1",
+                        "question": "Which relational algebra operation is used to select rows satisfying a condition?",
+                        "options": [
+                            "Project (π)",
+                            "Select (σ)",
+                            "Join (⋈)",
+                            "Union (∪)"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Select (σ)",
+                        "topic": "Relational algebra",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U4-2022-Q2",
+                        "question": "A schedule S is conflict serializable if its precedence graph is:",
+                        "options": [
+                            "Connected",
+                            "Complete",
+                            "Acyclic",
+                            "Cyclic"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Acyclic",
+                        "topic": "Transaction management",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U4-2022-Q3",
+                        "question": "In SQL, which clause is used to filter groups after GROUP BY?",
+                        "options": [
+                            "WHERE",
+                            "HAVING",
+                            "FILTER",
+                            "CHECK"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "HAVING",
+                        "topic": "SQL",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U4-2022-Q4",
+                        "question": "The number of superkeys for relation R(A,B,C,D) with candidate key A is:",
+                        "options": [
+                            "4",
+                            "8",
+                            "16",
+                            "2"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "8",
+                        "topic": "Keys",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U4-2022-Q5",
+                        "question": "In two-phase locking protocol, locks are acquired in the:",
+                        "options": [
+                            "Growing phase only",
+                            "Shrinking phase only",
+                            "Growing phase and released in shrinking phase",
+                            "Any order"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Growing phase and released in shrinking phase",
+                        "topic": "Concurrency control",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U4-2022-Q6",
+                        "question": "The checkpoints in a database recovery system are used to:",
+                        "options": [
+                            "Increase execution time",
+                            "Reduce the time taken for recovery",
+                            "Prevent deadlocks",
+                            "Optimize query execution"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Reduce the time taken for recovery",
+                        "topic": "Recovery",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "June 2023",
+                "questions": [
+                    {
+                        "q_id": "P2-U4-2023-Q1",
+                        "question": "A relation is in BCNF if for every non-trivial FD X→Y, X is:",
+                        "options": [
+                            "A candidate key",
+                            "A primary key",
+                            "A super key",
+                            "Any attribute"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "A super key",
+                        "topic": "Normalization",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U4-2023-Q2",
+                        "question": "In SQL, which join preserves all rows from the left table?",
+                        "options": [
+                            "INNER JOIN",
+                            "RIGHT JOIN",
+                            "LEFT JOIN",
+                            "CROSS JOIN"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "LEFT JOIN",
+                        "topic": "SQL",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U4-2023-Q3",
+                        "question": "Which of the following is NOT a NoSQL database?",
+                        "options": [
+                            "MongoDB",
+                            "Cassandra",
+                            "PostgreSQL",
+                            "Redis"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "PostgreSQL",
+                        "topic": "NoSQL",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U4-2023-Q4",
+                        "question": "In DBMS, ACID property that ensures concurrent transactions produce the same result as serial execution is:",
+                        "options": [
+                            "Atomicity",
+                            "Consistency",
+                            "Isolation",
+                            "Durability"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Isolation",
+                        "topic": "Transaction management",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U4-2023-Q5",
+                        "question": "Which RAID level uses block-level striping with distributed parity?",
+                        "options": [
+                            "RAID 0",
+                            "RAID 1",
+                            "RAID 3",
+                            "RAID 5"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "RAID 5",
+                        "topic": "Storage",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U4-2023-Q6",
+                        "question": "Dense index means:",
+                        "options": [
+                            "One index entry for every search key value in data file",
+                            "One index entry per block of data file",
+                            "Index entries only for unique values",
+                            "No index entries"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "One index entry for every search key value in data file",
+                        "topic": "Indexing",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P2-U4-2024-Q1",
+                        "question": "A relation R has 1000 tuples. A B+ tree index of order 100 on a key field of R has approximately how many levels?",
+                        "options": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "2",
+                        "topic": "Indexing",
+                        "difficulty": "Hard"
+                    },
+                    {
+                        "q_id": "P2-U4-2024-Q2",
+                        "question": "In SQL, which keyword is used to remove duplicate rows from query results?",
+                        "options": [
+                            "UNIQUE",
+                            "DISTINCT",
+                            "DIFFERENT",
+                            "SINGLE"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "DISTINCT",
+                        "topic": "SQL",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U4-2024-Q3",
+                        "question": "A deadlock occurs when:",
+                        "options": [
+                            "A transaction is waiting for a lock",
+                            "Two or more transactions are waiting for each other's locks",
+                            "A transaction releases a lock",
+                            "No locks are available"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Two or more transactions are waiting for each other's locks",
+                        "topic": "Concurrency control",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U4-2024-Q4",
+                        "question": "The closure of attribute set {A,B} with FDs {A→C, BC→D, D→E} contains:",
+                        "options": [
+                            "{A,C,D}",
+                            "{A,B,C,D,E}",
+                            "{A,B,C}",
+                            "{A,B,D}"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "{A,B,C,D,E}",
+                        "topic": "Functional dependencies",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U4-2024-Q5",
+                        "question": "Which concurrency control technique uses timestamps?",
+                        "options": [
+                            "Two-phase locking",
+                            "Timestamp ordering",
+                            "Lock-based protocol",
+                            "Graph-based protocol"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Timestamp ordering",
+                        "topic": "Concurrency control",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P2-U4-2025-Q1",
+                        "question": "A data warehouse is characterized as:",
+                        "options": [
+                            "Transaction-oriented, volatile",
+                            "Subject-oriented, non-volatile",
+                            "Application-oriented, volatile",
+                            "Process-oriented, real-time"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Subject-oriented, non-volatile",
+                        "topic": "Data warehousing",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U4-2025-Q2",
+                        "question": "In SQL, a correlated subquery is evaluated:",
+                        "options": [
+                            "Once for the entire query",
+                            "Once for each row processed by the outer query",
+                            "Before the outer query",
+                            "After the outer query"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Once for each row processed by the outer query",
+                        "topic": "SQL",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U4-2025-Q3",
+                        "question": "The degree of a relation refers to the number of:",
+                        "options": [
+                            "Tuples",
+                            "Attributes",
+                            "Candidate keys",
+                            "Foreign keys"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Attributes",
+                        "topic": "Relational model",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U4-2025-Q4",
+                        "question": "Which normal form eliminates transitive dependencies?",
+                        "options": [
+                            "1NF",
+                            "2NF",
+                            "3NF",
+                            "BCNF"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "3NF",
+                        "topic": "Normalization",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U4-2025-Q5",
+                        "question": "OLAP stands for:",
+                        "options": [
+                            "Online Analytical Processing",
+                            "Online Automated Processing",
+                            "Offline Analytical Processing",
+                            "Online Application Processing"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Online Analytical Processing",
+                        "topic": "Data warehousing",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U4-2025-Q6",
+                        "question": "In DBMS, a foreign key enforces:",
+                        "options": [
+                            "Entity integrity",
+                            "Referential integrity",
+                            "Domain integrity",
+                            "User-defined integrity"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Referential integrity",
+                        "topic": "Integrity constraints",
+                        "difficulty": "Easy"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 5,
+        "unit_name": "System Software and Operating System",
+        "description": "Assemblers, compilers, linkers, loaders, OS concepts, process management, memory management, file systems",
+        "priority": "HIGH",
+        "avg_questions": "5-6",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P2-U5-2021-Q1",
+                        "question": "In an operating system, a semaphore is used to solve:",
+                        "options": [
+                            "Memory fragmentation",
+                            "Process synchronization",
+                            "File allocation",
+                            "Deadlock prevention"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Process synchronization",
+                        "topic": "Process synchronization",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U5-2021-Q2",
+                        "question": "Which scheduling algorithm gives minimum average waiting time?",
+                        "options": [
+                            "FCFS",
+                            "SJF (Shortest Job First)",
+                            "Round Robin",
+                            "Priority scheduling"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "SJF (Shortest Job First)",
+                        "topic": "CPU scheduling",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U5-2021-Q3",
+                        "question": "In a paging system, the page table stores:",
+                        "options": [
+                            "All page contents",
+                            "Mapping from logical page number to physical frame number",
+                            "Only valid pages",
+                            "Disk addresses of pages"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Mapping from logical page number to physical frame number",
+                        "topic": "Memory management",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U5-2021-Q4",
+                        "question": "The Banker's algorithm is used to:",
+                        "options": [
+                            "Detect deadlocks",
+                            "Prevent deadlocks",
+                            "Avoid deadlocks",
+                            "Recover from deadlocks"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Avoid deadlocks",
+                        "topic": "Deadlock handling",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U5-2021-Q5",
+                        "question": "In the context of assemblers, what does a two-pass assembler do in pass 1?",
+                        "options": [
+                            "Generate machine code",
+                            "Build symbol table",
+                            "Generate object code",
+                            "Link libraries"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Build symbol table",
+                        "topic": "Assemblers",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P2-U5-2022-Q1",
+                        "question": "A loader performs which of the following functions?",
+                        "options": [
+                            "Translation of source code",
+                            "Loading executable code into memory",
+                            "Syntax checking",
+                            "Code optimization"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Loading executable code into memory",
+                        "topic": "Loaders",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U5-2022-Q2",
+                        "question": "In Unix, the fork() system call returns 0 to:",
+                        "options": [
+                            "The parent process",
+                            "The child process",
+                            "Both parent and child",
+                            "The operating system"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "The child process",
+                        "topic": "System calls",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U5-2022-Q3",
+                        "question": "Belady's anomaly occurs in which page replacement algorithm?",
+                        "options": [
+                            "LRU",
+                            "Optimal",
+                            "FIFO",
+                            "Second-chance"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "FIFO",
+                        "topic": "Page replacement",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U5-2022-Q4",
+                        "question": "In segmentation, the logical address consists of:",
+                        "options": [
+                            "Page number and offset",
+                            "Segment number and offset",
+                            "Frame number and offset",
+                            "Base and limit"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Segment number and offset",
+                        "topic": "Memory management",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U5-2022-Q5",
+                        "question": "A linker resolves:",
+                        "options": [
+                            "Syntax errors",
+                            "External references (symbols) between object modules",
+                            "Macro calls",
+                            "Comments"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "External references (symbols) between object modules",
+                        "topic": "Linkers",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U5-2022-Q6",
+                        "question": "The working set model is used in which memory management strategy?",
+                        "options": [
+                            "Paging",
+                            "Segmentation",
+                            "Demand paging",
+                            "Virtual memory with thrashing prevention"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "Virtual memory with thrashing prevention",
+                        "topic": "Memory management",
+                        "difficulty": "Hard"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "June 2023",
+                "questions": [
+                    {
+                        "q_id": "P2-U5-2023-Q1",
+                        "question": "Which of the following is NOT a process state?",
+                        "options": [
+                            "Running",
+                            "Waiting",
+                            "Ready",
+                            "Blocked by CPU"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "Blocked by CPU",
+                        "topic": "Process management",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U5-2023-Q2",
+                        "question": "A critical section is a code segment where:",
+                        "options": [
+                            "Only system processes can execute",
+                            "Shared resources are accessed and must be executed atomically",
+                            "No process can enter",
+                            "Processes run in parallel"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Shared resources are accessed and must be executed atomically",
+                        "topic": "Process synchronization",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U5-2023-Q3",
+                        "question": "In a compiler, the lexical analyzer converts source code into:",
+                        "options": [
+                            "Assembly code",
+                            "Machine code",
+                            "Tokens",
+                            "Intermediate code"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Tokens",
+                        "topic": "Compilers",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U5-2023-Q4",
+                        "question": "Which macro processor parameter passing method substitutes the actual parameter text directly?",
+                        "options": [
+                            "Call by value",
+                            "Call by reference",
+                            "Call by name (textual substitution)",
+                            "Call by result"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Call by name (textual substitution)",
+                        "topic": "Macro processors",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U5-2023-Q5",
+                        "question": "Thrashing occurs when:",
+                        "options": [
+                            "CPU utilization is high",
+                            "The system spends more time in paging than executing",
+                            "Memory is fully utilized",
+                            "There are too few processes"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "The system spends more time in paging than executing",
+                        "topic": "Memory management",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P2-U5-2024-Q1",
+                        "question": "Which system call creates a new process in Unix/Linux?",
+                        "options": [
+                            "exec()",
+                            "fork()",
+                            "wait()",
+                            "exit()"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "fork()",
+                        "topic": "System calls",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U5-2024-Q2",
+                        "question": "In the context of compilers, YACC is a tool for:",
+                        "options": [
+                            "Lexical analysis",
+                            "Parser generation",
+                            "Code generation",
+                            "Code optimization"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Parser generation",
+                        "topic": "Compilers",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U5-2024-Q3",
+                        "question": "A semaphore that can take only values 0 and 1 is called:",
+                        "options": [
+                            "Counting semaphore",
+                            "Binary semaphore (mutex)",
+                            "Weak semaphore",
+                            "Strong semaphore"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Binary semaphore (mutex)",
+                        "topic": "Process synchronization",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U5-2024-Q4",
+                        "question": "In LRU page replacement, the page to be replaced is the one that:",
+                        "options": [
+                            "Was loaded first",
+                            "Has been in memory the longest without being used",
+                            "Was loaded last",
+                            "Has the smallest page number"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Has been in memory the longest without being used",
+                        "topic": "Page replacement",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U5-2024-Q5",
+                        "question": "The output of lexical analyzer is input to:",
+                        "options": [
+                            "Code optimizer",
+                            "Syntax analyzer (parser)",
+                            "Code generator",
+                            "Semantic analyzer"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Syntax analyzer (parser)",
+                        "topic": "Compilers",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U5-2024-Q6",
+                        "question": "Dining Philosophers problem illustrates:",
+                        "options": [
+                            "CPU scheduling",
+                            "Deadlock and synchronization",
+                            "Memory allocation",
+                            "File system design"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Deadlock and synchronization",
+                        "topic": "Process synchronization",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P2-U5-2025-Q1",
+                        "question": "Which scheduling algorithm is preemptive?",
+                        "options": [
+                            "FCFS",
+                            "SJF (non-preemptive)",
+                            "Round Robin",
+                            "Priority (non-preemptive)"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Round Robin",
+                        "topic": "CPU scheduling",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U5-2025-Q2",
+                        "question": "Intermediate code generation comes after which phase in a compiler?",
+                        "options": [
+                            "Lexical analysis",
+                            "Syntax analysis",
+                            "Semantic analysis",
+                            "Code optimization"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Semantic analysis",
+                        "topic": "Compilers",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U5-2025-Q3",
+                        "question": "An editor that processes text files and uses regular expressions for searching is:",
+                        "options": [
+                            "Notepad",
+                            "Vi/Vim",
+                            "MS Paint",
+                            "Photoshop"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Vi/Vim",
+                        "topic": "Text editors",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U5-2025-Q4",
+                        "question": "In an OS, the long-term scheduler controls the:",
+                        "options": [
+                            "Degree of multiprogramming",
+                            "Which process gets the CPU next",
+                            "Order of I/O operations",
+                            "Swapping between main and secondary memory"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Degree of multiprogramming",
+                        "topic": "CPU scheduling",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U5-2025-Q5",
+                        "question": "The reentrant code can be:",
+                        "options": [
+                            "Modified during execution",
+                            "Shared by multiple processes simultaneously",
+                            "Used only by one process",
+                            "Executed only in kernel mode"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Shared by multiple processes simultaneously",
+                        "topic": "Memory management",
+                        "difficulty": "Medium"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 6,
+        "unit_name": "Software Engineering",
+        "description": "SDLC models, requirements, design, testing, maintenance, metrics, estimation, Agile",
+        "priority": "HIGH",
+        "avg_questions": "5-6",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P2-U6-2021-Q1",
+                        "question": "Which software development model is also known as the classic life cycle model?",
+                        "options": [
+                            "Spiral model",
+                            "Waterfall model",
+                            "Prototype model",
+                            "Agile model"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Waterfall model",
+                        "topic": "SDLC models",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U6-2021-Q2",
+                        "question": "In software testing, white-box testing is also known as:",
+                        "options": [
+                            "Functional testing",
+                            "Structural testing",
+                            "Acceptance testing",
+                            "Regression testing"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Structural testing",
+                        "topic": "Software testing",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U6-2021-Q3",
+                        "question": "Cyclomatic complexity V(G) for a flow graph with e edges and n nodes is:",
+                        "options": [
+                            "e - n",
+                            "e - n + 2",
+                            "n - e + 2",
+                            "e + n - 2"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "e - n + 2",
+                        "topic": "Software metrics",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U6-2021-Q4",
+                        "question": "Cohesion in software design refers to:",
+                        "options": [
+                            "Interdependence between modules",
+                            "The degree to which elements within a module belong together",
+                            "The number of connections between modules",
+                            "The size of a module"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "The degree to which elements within a module belong together",
+                        "topic": "Software design",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U6-2021-Q5",
+                        "question": "Which of the following is NOT a UML diagram?",
+                        "options": [
+                            "Use case diagram",
+                            "Class diagram",
+                            "Data flow diagram",
+                            "Sequence diagram"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Data flow diagram",
+                        "topic": "UML",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U6-2021-Q6",
+                        "question": "The SRS (Software Requirements Specification) document is created during which phase?",
+                        "options": [
+                            "Design",
+                            "Coding",
+                            "Requirements analysis",
+                            "Testing"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Requirements analysis",
+                        "topic": "SDLC phases",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P2-U6-2022-Q1",
+                        "question": "Which testing is performed without executing the code?",
+                        "options": [
+                            "Unit testing",
+                            "Integration testing",
+                            "Static testing",
+                            "Dynamic testing"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Static testing",
+                        "topic": "Software testing",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U6-2022-Q2",
+                        "question": "In Agile methodology, a sprint typically lasts:",
+                        "options": [
+                            "1-2 days",
+                            "1-4 weeks",
+                            "3-6 months",
+                            "As long as needed"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "1-4 weeks",
+                        "topic": "Agile",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U6-2022-Q3",
+                        "question": "The principle of 'open for extension, closed for modification' is related to:",
+                        "options": [
+                            "Single Responsibility Principle",
+                            "Open/Closed Principle",
+                            "Liskov Substitution Principle",
+                            "Interface Segregation Principle"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Open/Closed Principle",
+                        "topic": "Design principles",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U6-2022-Q4",
+                        "question": "Function Point (FP) is a measure of:",
+                        "options": [
+                            "Code complexity",
+                            "Software size based on functionality",
+                            "Number of lines of code",
+                            "Number of modules"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Software size based on functionality",
+                        "topic": "Software metrics",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U6-2022-Q5",
+                        "question": "Black-box testing technique that divides input into classes is:",
+                        "options": [
+                            "Boundary value analysis",
+                            "Equivalence partitioning",
+                            "Decision table testing",
+                            "State transition testing"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Equivalence partitioning",
+                        "topic": "Software testing",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "June 2023",
+                "questions": [
+                    {
+                        "q_id": "P2-U6-2023-Q1",
+                        "question": "COCOMO model is used for:",
+                        "options": [
+                            "Software cost estimation",
+                            "Software testing",
+                            "Software design",
+                            "Software maintenance"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Software cost estimation",
+                        "topic": "Software estimation",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U6-2023-Q2",
+                        "question": "In software engineering, a module with high coupling and low cohesion is considered:",
+                        "options": [
+                            "Good design",
+                            "Acceptable design",
+                            "Poor design",
+                            "Ideal design"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Poor design",
+                        "topic": "Software design",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U6-2023-Q3",
+                        "question": "Which testing level verifies that individual components work correctly together?",
+                        "options": [
+                            "Unit testing",
+                            "Integration testing",
+                            "System testing",
+                            "Acceptance testing"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Integration testing",
+                        "topic": "Software testing",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U6-2023-Q4",
+                        "question": "The spiral model was proposed by:",
+                        "options": [
+                            "Winston Royce",
+                            "Barry Boehm",
+                            "Tom DeMarco",
+                            "Grady Booch"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Barry Boehm",
+                        "topic": "SDLC models",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U6-2023-Q5",
+                        "question": "Which metric measures the number of linearly independent paths through a program?",
+                        "options": [
+                            "LOC",
+                            "Halstead metrics",
+                            "Cyclomatic complexity",
+                            "Function points"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Cyclomatic complexity",
+                        "topic": "Software metrics",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U6-2023-Q6",
+                        "question": "A software project has 50 FP and productivity is 10 FP/person-month. Effort in person-months is:",
+                        "options": [
+                            "5",
+                            "50",
+                            "500",
+                            "0.2"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "5",
+                        "topic": "Software estimation",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P2-U6-2024-Q1",
+                        "question": "Alpha testing is performed by:",
+                        "options": [
+                            "Developers",
+                            "End users at the developer's site",
+                            "End users at their own site",
+                            "QA team only"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "End users at the developer's site",
+                        "topic": "Software testing",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U6-2024-Q2",
+                        "question": "Which SDLC model is best suited for projects with unclear requirements?",
+                        "options": [
+                            "Waterfall",
+                            "Prototype/Evolutionary",
+                            "V-model",
+                            "Cleanroom"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Prototype/Evolutionary",
+                        "topic": "SDLC models",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U6-2024-Q3",
+                        "question": "In object-oriented design, 'is-a' relationship is implemented through:",
+                        "options": [
+                            "Composition",
+                            "Aggregation",
+                            "Inheritance",
+                            "Association"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Inheritance",
+                        "topic": "OOD",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U6-2024-Q4",
+                        "question": "The key difference between verification and validation is:",
+                        "options": [
+                            "Verification checks if we built the product right; validation checks if we built the right product",
+                            "There is no difference",
+                            "Verification is testing; validation is inspection",
+                            "Verification is done by QA; validation by developers"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Verification checks if we built the product right; validation checks if we built the right product",
+                        "topic": "V&V",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U6-2024-Q5",
+                        "question": "Risk management in software engineering includes:",
+                        "options": [
+                            "Only risk identification",
+                            "Risk identification, analysis, planning, and monitoring",
+                            "Only risk mitigation",
+                            "Only risk avoidance"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Risk identification, analysis, planning, and monitoring",
+                        "topic": "Risk management",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P2-U6-2025-Q1",
+                        "question": "In Scrum, the Product Owner is responsible for:",
+                        "options": [
+                            "Managing the development team",
+                            "Maintaining the product backlog",
+                            "Removing impediments",
+                            "Facilitating daily stand-ups"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Maintaining the product backlog",
+                        "topic": "Agile/Scrum",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U6-2025-Q2",
+                        "question": "Regression testing ensures:",
+                        "options": [
+                            "New features work correctly",
+                            "Previously working functionality still works after changes",
+                            "The system meets user requirements",
+                            "Code coverage is 100%"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Previously working functionality still works after changes",
+                        "topic": "Software testing",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U6-2025-Q3",
+                        "question": "In COCOMO II, which factor does NOT affect effort estimation?",
+                        "options": [
+                            "Product complexity",
+                            "Development team capability",
+                            "Office location color",
+                            "Required reliability"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Office location color",
+                        "topic": "Software estimation",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U6-2025-Q4",
+                        "question": "A software metric that measures the number of unique operators and operands is:",
+                        "options": [
+                            "McCabe's metric",
+                            "Halstead's metric",
+                            "Function Points",
+                            "LOC"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Halstead's metric",
+                        "topic": "Software metrics",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U6-2025-Q5",
+                        "question": "In DFD (Data Flow Diagram), a circle represents:",
+                        "options": [
+                            "Data store",
+                            "External entity",
+                            "Process/Function",
+                            "Data flow"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Process/Function",
+                        "topic": "Structured analysis",
+                        "difficulty": "Easy"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 7,
+        "unit_name": "Data Structures and Algorithms",
+        "description": "Arrays, stacks, queues, linked lists, trees, graphs, sorting, searching, hashing, algorithm design",
+        "priority": "VERY HIGH",
+        "avg_questions": "6-7",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P2-U7-2021-Q1",
+                        "question": "The worst-case time complexity of binary search is:",
+                        "options": [
+                            "O(1)",
+                            "O(n)",
+                            "O(log n)",
+                            "O(n log n)"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "O(log n)",
+                        "topic": "Searching",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U7-2021-Q2",
+                        "question": "In a stack, insertion and deletion take place at:",
+                        "options": [
+                            "The bottom",
+                            "The middle",
+                            "The top (same end)",
+                            "Either end"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "The top (same end)",
+                        "topic": "Stacks",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U7-2021-Q3",
+                        "question": "The minimum number of queues required to implement a stack is:",
+                        "options": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "2",
+                        "topic": "Stacks and queues",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U7-2021-Q4",
+                        "question": "Which sorting algorithm has the best average-case time complexity?",
+                        "options": [
+                            "Bubble sort",
+                            "Selection sort",
+                            "Insertion sort",
+                            "Merge sort"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "Merge sort",
+                        "topic": "Sorting",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U7-2021-Q5",
+                        "question": "In a binary search tree, the inorder traversal of the tree produces:",
+                        "options": [
+                            "Unsorted order",
+                            "Sorted ascending order",
+                            "Sorted descending order",
+                            "Level order"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Sorted ascending order",
+                        "topic": "BST",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U7-2021-Q6",
+                        "question": "The Huffman coding algorithm uses which data structure?",
+                        "options": [
+                            "Stack",
+                            "Queue",
+                            "Priority queue (min-heap)",
+                            "Linked list"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Priority queue (min-heap)",
+                        "topic": "Greedy algorithms",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P2-U7-2022-Q1",
+                        "question": "Dijkstra's algorithm is used to find:",
+                        "options": [
+                            "Minimum spanning tree",
+                            "Single-source shortest path in a weighted graph with non-negative edges",
+                            "All-pairs shortest path",
+                            "Longest path in a graph"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Single-source shortest path in a weighted graph with non-negative edges",
+                        "topic": "Graph algorithms",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U7-2022-Q2",
+                        "question": "The maximum number of nodes in a binary tree of height h is:",
+                        "options": [
+                            "2^h",
+                            "2^(h+1) - 1",
+                            "2^h - 1",
+                            "h^2"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "2^(h+1) - 1",
+                        "topic": "Binary trees",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U7-2022-Q3",
+                        "question": "Kruskal's algorithm uses which data structure to detect cycles?",
+                        "options": [
+                            "Stack",
+                            "Queue",
+                            "Disjoint Set (Union-Find)",
+                            "Hash table"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Disjoint Set (Union-Find)",
+                        "topic": "Graph algorithms",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U7-2022-Q4",
+                        "question": "The time complexity of inserting an element into an AVL tree with n nodes is:",
+                        "options": [
+                            "O(1)",
+                            "O(log n)",
+                            "O(n)",
+                            "O(n log n)"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "O(log n)",
+                        "topic": "AVL trees",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U7-2022-Q5",
+                        "question": "In a circular queue of size n, the condition for queue full when using (rear+1)%n == front is that the queue can hold maximum:",
+                        "options": [
+                            "n elements",
+                            "n-1 elements",
+                            "n+1 elements",
+                            "n/2 elements"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "n-1 elements",
+                        "topic": "Queues",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U7-2022-Q6",
+                        "question": "The Floyd-Warshall algorithm has time complexity:",
+                        "options": [
+                            "O(V)",
+                            "O(V+E)",
+                            "O(V^3)",
+                            "O(V log V)"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "O(V^3)",
+                        "topic": "Graph algorithms",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "June 2023",
+                "questions": [
+                    {
+                        "q_id": "P2-U7-2023-Q1",
+                        "question": "Which data structure is used for implementing recursion?",
+                        "options": [
+                            "Queue",
+                            "Stack",
+                            "Linked list",
+                            "Tree"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Stack",
+                        "topic": "Data structures",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U7-2023-Q2",
+                        "question": "Quick sort has worst-case time complexity of O(n^2) when:",
+                        "options": [
+                            "Array is already sorted and pivot is first/last element",
+                            "Array is randomly ordered",
+                            "Array has all equal elements",
+                            "Pivot is chosen as median"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Array is already sorted and pivot is first/last element",
+                        "topic": "Sorting",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U7-2023-Q3",
+                        "question": "In a complete binary tree with n nodes, the number of leaf nodes is approximately:",
+                        "options": [
+                            "n/2",
+                            "n",
+                            "log n",
+                            "n^2"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "n/2",
+                        "topic": "Binary trees",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U7-2023-Q4",
+                        "question": "The postfix expression for (A+B)*(C-D) is:",
+                        "options": [
+                            "AB+CD-*",
+                            "A+B*C-D",
+                            "ABCD+-*",
+                            "*+AB-CD"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "AB+CD-*",
+                        "topic": "Stacks",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U7-2023-Q5",
+                        "question": "Which of the following algorithms is NOT a divide-and-conquer algorithm?",
+                        "options": [
+                            "Merge sort",
+                            "Quick sort",
+                            "Binary search",
+                            "Dijkstra's algorithm"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "Dijkstra's algorithm",
+                        "topic": "Algorithm paradigms",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U7-2023-Q6",
+                        "question": "The height of a complete binary tree with 63 nodes is:",
+                        "options": [
+                            "4",
+                            "5",
+                            "6",
+                            "7"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "5",
+                        "topic": "Binary trees",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P2-U7-2024-Q1",
+                        "question": "In a doubly linked list, each node contains:",
+                        "options": [
+                            "One pointer",
+                            "Two pointers (prev and next)",
+                            "Three pointers",
+                            "No pointers"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Two pointers (prev and next)",
+                        "topic": "Linked lists",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U7-2024-Q2",
+                        "question": "Prim's algorithm for finding MST uses which approach?",
+                        "options": [
+                            "Divide and conquer",
+                            "Dynamic programming",
+                            "Greedy",
+                            "Backtracking"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Greedy",
+                        "topic": "Graph algorithms",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U7-2024-Q3",
+                        "question": "The minimum number of stacks needed to implement a queue is:",
+                        "options": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "2",
+                        "topic": "Stacks and queues",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U7-2024-Q4",
+                        "question": "In a heap, the parent of node at index i (1-based indexing) is at:",
+                        "options": [
+                            "2i",
+                            "2i+1",
+                            "⌊i/2⌋",
+                            "i-1"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "⌊i/2⌋",
+                        "topic": "Heaps",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U7-2024-Q5",
+                        "question": "Dynamic programming is used when a problem has:",
+                        "options": [
+                            "Only one subproblem",
+                            "Overlapping subproblems and optimal substructure",
+                            "No subproblems",
+                            "Only greedy choice property"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Overlapping subproblems and optimal substructure",
+                        "topic": "Dynamic programming",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U7-2024-Q6",
+                        "question": "The minimum number of edges in a connected graph with n vertices is:",
+                        "options": [
+                            "n",
+                            "n-1",
+                            "n(n-1)/2",
+                            "n+1"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "n-1",
+                        "topic": "Graph theory",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P2-U7-2025-Q1",
+                        "question": "What is the time complexity of heap sort?",
+                        "options": [
+                            "O(n)",
+                            "O(n log n)",
+                            "O(n^2)",
+                            "O(log n)"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "O(n log n)",
+                        "topic": "Sorting",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U7-2025-Q2",
+                        "question": "A sparse graph is best represented using:",
+                        "options": [
+                            "Adjacency matrix",
+                            "Adjacency list",
+                            "Incidence matrix",
+                            "Edge list only"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Adjacency list",
+                        "topic": "Graph representation",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U7-2025-Q3",
+                        "question": "The 0-1 Knapsack problem can be solved optimally using:",
+                        "options": [
+                            "Greedy approach",
+                            "Divide and conquer",
+                            "Dynamic programming",
+                            "Backtracking only"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Dynamic programming",
+                        "topic": "Algorithm paradigms",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U7-2025-Q4",
+                        "question": "In a hash table using chaining, the worst-case search time is:",
+                        "options": [
+                            "O(1)",
+                            "O(log n)",
+                            "O(n)",
+                            "O(n log n)"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "O(n)",
+                        "topic": "Hashing",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U7-2025-Q5",
+                        "question": "Which traversal of a BST gives keys in descending order?",
+                        "options": [
+                            "Inorder",
+                            "Preorder",
+                            "Postorder",
+                            "Reverse inorder (right, root, left)"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "Reverse inorder (right, root, left)",
+                        "topic": "BST",
+                        "difficulty": "Medium"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 8,
+        "unit_name": "Theory of Computation and Compilers",
+        "description": "Finite automata, regular languages, CFG, PDA, Turing machines, computability, parsing, compiler phases",
+        "priority": "HIGH",
+        "avg_questions": "5-6",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P2-U8-2021-Q1",
+                        "question": "Which automaton is equivalent to a regular expression?",
+                        "options": [
+                            "Pushdown automaton",
+                            "Turing machine",
+                            "Finite automaton",
+                            "Linear bounded automaton"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Finite automaton",
+                        "topic": "Automata theory",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U8-2021-Q2",
+                        "question": "The language L = {a^n b^n | n ≥ 0} is:",
+                        "options": [
+                            "Regular",
+                            "Context-free but not regular",
+                            "Context-sensitive",
+                            "Recursively enumerable but not context-free"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Context-free but not regular",
+                        "topic": "Formal languages",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U8-2021-Q3",
+                        "question": "In compiler design, the handle in bottom-up parsing is:",
+                        "options": [
+                            "A terminal symbol",
+                            "A non-terminal on the left side of production",
+                            "A substring matching the right side of a production to be reduced",
+                            "The start symbol"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "A substring matching the right side of a production to be reduced",
+                        "topic": "Parsing",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U8-2021-Q4",
+                        "question": "A grammar is ambiguous if:",
+                        "options": [
+                            "It has no productions",
+                            "A string has more than one leftmost derivation",
+                            "It is not in CNF",
+                            "It generates no strings"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "A string has more than one leftmost derivation",
+                        "topic": "Grammars",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U8-2021-Q5",
+                        "question": "The language accepted by a pushdown automaton is:",
+                        "options": [
+                            "Regular language",
+                            "Context-free language",
+                            "Context-sensitive language",
+                            "Recursive language"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Context-free language",
+                        "topic": "Automata theory",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P2-U8-2022-Q1",
+                        "question": "Which of the following is NOT a closure property of regular languages?",
+                        "options": [
+                            "Union",
+                            "Intersection",
+                            "Complement",
+                            "Subset (all subsets)"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "Subset (all subsets)",
+                        "topic": "Regular languages",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U8-2022-Q2",
+                        "question": "LL(1) parser is a type of:",
+                        "options": [
+                            "Bottom-up parser",
+                            "Top-down parser",
+                            "LR parser",
+                            "LALR parser"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Top-down parser",
+                        "topic": "Parsing",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U8-2022-Q3",
+                        "question": "The Chomsky Normal Form (CNF) requires each production to be of the form:",
+                        "options": [
+                            "A → a or A → BC",
+                            "A → aB",
+                            "A → Ba",
+                            "A → BC or A → aA"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "A → a or A → BC",
+                        "topic": "Grammars",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U8-2022-Q4",
+                        "question": "The pumping lemma is used to prove that a language is:",
+                        "options": [
+                            "Regular",
+                            "Context-free",
+                            "Not regular or not context-free",
+                            "Decidable"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Not regular or not context-free",
+                        "topic": "Formal languages",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U8-2022-Q5",
+                        "question": "Which problem is undecidable?",
+                        "options": [
+                            "Membership problem for regular languages",
+                            "Emptiness problem for CFGs",
+                            "Halting problem for Turing machines",
+                            "Finiteness problem for regular languages"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Halting problem for Turing machines",
+                        "topic": "Undecidability",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U8-2022-Q6",
+                        "question": "In an LR parser, 'R' stands for:",
+                        "options": [
+                            "Recursive",
+                            "Rightmost derivation (in reverse)",
+                            "Regular",
+                            "Relational"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Rightmost derivation (in reverse)",
+                        "topic": "Parsing",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "June 2023",
+                "questions": [
+                    {
+                        "q_id": "P2-U8-2023-Q1",
+                        "question": "Moore machine and Mealy machine are types of:",
+                        "options": [
+                            "Pushdown automata",
+                            "Turing machines",
+                            "Finite state machines with output",
+                            "Regular expressions"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Finite state machines with output",
+                        "topic": "Automata theory",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U8-2023-Q2",
+                        "question": "The language generated by the CFG: S → aSb | ε is:",
+                        "options": [
+                            "{a^n b^m | n,m ≥ 0}",
+                            "{a^n b^n | n ≥ 0}",
+                            "{a^n b^m | n > m}",
+                            "{a^n b^m | n ≠ m}"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "{a^n b^n | n ≥ 0}",
+                        "topic": "Grammars",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U8-2023-Q3",
+                        "question": "A shift-reduce conflict occurs in which type of parser?",
+                        "options": [
+                            "LL parser",
+                            "Operator precedence parser",
+                            "LR parser",
+                            "Recursive descent parser"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "LR parser",
+                        "topic": "Parsing",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U8-2023-Q4",
+                        "question": "Which of the following language classes is the largest (most expressive)?",
+                        "options": [
+                            "Regular languages",
+                            "Context-free languages",
+                            "Context-sensitive languages",
+                            "Recursively enumerable languages"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "Recursively enumerable languages",
+                        "topic": "Chomsky hierarchy",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U8-2023-Q5",
+                        "question": "In a compiler, the symbol table is primarily used during:",
+                        "options": [
+                            "Lexical analysis only",
+                            "Syntax analysis only",
+                            "All phases (lexical analysis through code generation)",
+                            "Code optimization only"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "All phases (lexical analysis through code generation)",
+                        "topic": "Compilers",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P2-U8-2024-Q1",
+                        "question": "A grammar G is regular if all productions are of the form:",
+                        "options": [
+                            "A → aB or A → a",
+                            "A → α (any string)",
+                            "A → BC",
+                            "S → ε"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "A → aB or A → a",
+                        "topic": "Grammars",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U8-2024-Q2",
+                        "question": "Which parser uses FIRST and FOLLOW sets for construction?",
+                        "options": [
+                            "SLR parser",
+                            "LL(1) parser",
+                            "Canonical LR parser",
+                            "LALR parser"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "LL(1) parser",
+                        "topic": "Parsing",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U8-2024-Q3",
+                        "question": "Post correspondence problem (PCP) is:",
+                        "options": [
+                            "Decidable for all instances",
+                            "Undecidable in general",
+                            "Always halts",
+                            "Solvable in polynomial time"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Undecidable in general",
+                        "topic": "Undecidability",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U8-2024-Q4",
+                        "question": "A grammar that has left recursion cannot be parsed by:",
+                        "options": [
+                            "LR parser",
+                            "LL parser (recursive descent)",
+                            "Operator precedence parser",
+                            "Shift-reduce parser"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "LL parser (recursive descent)",
+                        "topic": "Parsing",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U8-2024-Q5",
+                        "question": "The minimum number of states in a DFA accepting the language L = {w | w ends with '01'} over Σ={0,1} is:",
+                        "options": [
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "3",
+                        "topic": "Automata theory",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U8-2024-Q6",
+                        "question": "In compiler optimization, 'constant folding' refers to:",
+                        "options": [
+                            "Folding source code for readability",
+                            "Evaluating constant expressions at compile time",
+                            "Reducing the number of constants",
+                            "Removing all constants"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Evaluating constant expressions at compile time",
+                        "topic": "Code optimization",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P2-U8-2025-Q1",
+                        "question": "A Turing machine can compute:",
+                        "options": [
+                            "Only regular languages",
+                            "Only context-free languages",
+                            "All computable functions (Church-Turing thesis)",
+                            "Only decidable problems"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "All computable functions (Church-Turing thesis)",
+                        "topic": "Turing machines",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U8-2025-Q2",
+                        "question": "The language L = {ww^R | w ∈ {a,b}*} is:",
+                        "options": [
+                            "Regular",
+                            "Context-free but not regular",
+                            "Context-sensitive but not context-free",
+                            "Recursively enumerable"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Context-free but not regular",
+                        "topic": "Formal languages",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U8-2025-Q3",
+                        "question": "In a compiler, left factoring is done to:",
+                        "options": [
+                            "Remove ambiguity",
+                            "Eliminate left recursion",
+                            "Make a grammar suitable for top-down parsing by removing common prefixes",
+                            "Reduce code size"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Make a grammar suitable for top-down parsing by removing common prefixes",
+                        "topic": "Parsing",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U8-2025-Q4",
+                        "question": "Which is the most powerful parsing technique among these?",
+                        "options": [
+                            "LL(1)",
+                            "SLR",
+                            "LALR",
+                            "Canonical LR"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "Canonical LR",
+                        "topic": "Parsing",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U8-2025-Q5",
+                        "question": "A linear bounded automaton (LBA) accepts which class of languages?",
+                        "options": [
+                            "Regular",
+                            "Context-free",
+                            "Context-sensitive",
+                            "Recursively enumerable"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Context-sensitive",
+                        "topic": "Automata theory",
+                        "difficulty": "Medium"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 9,
+        "unit_name": "Data Communication and Computer Networks",
+        "description": "OSI/TCP-IP, LAN/MAN/WAN, routing, IP addressing, transport layer, application protocols, security",
+        "priority": "HIGH",
+        "avg_questions": "5-6",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P2-U9-2021-Q1",
+                        "question": "Which layer of the OSI model is responsible for routing?",
+                        "options": [
+                            "Physical layer",
+                            "Data link layer",
+                            "Network layer",
+                            "Transport layer"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Network layer",
+                        "topic": "OSI model",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U9-2021-Q2",
+                        "question": "IPv4 addresses consist of how many bits?",
+                        "options": [
+                            "16",
+                            "32",
+                            "64",
+                            "128"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "32",
+                        "topic": "IP addressing",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U9-2021-Q3",
+                        "question": "In TCP, the three-way handshake is used for:",
+                        "options": [
+                            "Data transfer",
+                            "Connection establishment",
+                            "Connection termination",
+                            "Error control"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Connection establishment",
+                        "topic": "TCP",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U9-2021-Q4",
+                        "question": "Which protocol is used to resolve IP addresses to MAC addresses?",
+                        "options": [
+                            "DNS",
+                            "DHCP",
+                            "ARP",
+                            "ICMP"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "ARP",
+                        "topic": "Network layer",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U9-2021-Q5",
+                        "question": "The subnet mask 255.255.255.192 corresponds to how many usable host addresses per subnet?",
+                        "options": [
+                            "62",
+                            "64",
+                            "128",
+                            "32"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "62",
+                        "topic": "Subnetting",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U9-2021-Q6",
+                        "question": "In CSMA/CD, CD stands for:",
+                        "options": [
+                            "Carrier Detection",
+                            "Collision Detection",
+                            "Code Division",
+                            "Channel Distribution"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Collision Detection",
+                        "topic": "MAC protocols",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P2-U9-2022-Q1",
+                        "question": "HTTP uses which transport layer protocol?",
+                        "options": [
+                            "UDP",
+                            "TCP",
+                            "ICMP",
+                            "IGMP"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "TCP",
+                        "topic": "Application layer",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U9-2022-Q2",
+                        "question": "The maximum transmission unit (MTU) for standard Ethernet is:",
+                        "options": [
+                            "512 bytes",
+                            "1024 bytes",
+                            "1500 bytes",
+                            "65535 bytes"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "1500 bytes",
+                        "topic": "Ethernet",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U9-2022-Q3",
+                        "question": "In cryptography, RSA algorithm is based on:",
+                        "options": [
+                            "Factoring large prime products",
+                            "Discrete logarithm",
+                            "Elliptic curves",
+                            "Substitution cipher"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Factoring large prime products",
+                        "topic": "Network security",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U9-2022-Q4",
+                        "question": "Which of the following is a class B private IP address?",
+                        "options": [
+                            "10.0.0.1",
+                            "172.16.0.1",
+                            "192.168.0.1",
+                            "127.0.0.1"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "172.16.0.1",
+                        "topic": "IP addressing",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U9-2022-Q5",
+                        "question": "DNS primarily uses which transport protocol for queries?",
+                        "options": [
+                            "TCP only",
+                            "UDP (and TCP for zone transfers)",
+                            "ICMP",
+                            "HTTP"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "UDP (and TCP for zone transfers)",
+                        "topic": "Application layer",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U9-2022-Q6",
+                        "question": "In the OSI model, encryption and decryption are functions of which layer?",
+                        "options": [
+                            "Application layer",
+                            "Presentation layer",
+                            "Session layer",
+                            "Transport layer"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Presentation layer",
+                        "topic": "OSI model",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "June 2023",
+                "questions": [
+                    {
+                        "q_id": "P2-U9-2023-Q1",
+                        "question": "Which routing algorithm uses link-state information?",
+                        "options": [
+                            "Distance vector routing",
+                            "Link state routing (OSPF)",
+                            "Flooding",
+                            "Path vector"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Link state routing (OSPF)",
+                        "topic": "Routing",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U9-2023-Q2",
+                        "question": "The number of layers in TCP/IP model is:",
+                        "options": [
+                            "4",
+                            "5",
+                            "7",
+                            "3"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "4",
+                        "topic": "TCP/IP model",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U9-2023-Q3",
+                        "question": "In sliding window protocol, the window size for selective repeat using n-bit sequence numbers can be at most:",
+                        "options": [
+                            "2^n",
+                            "2^n - 1",
+                            "2^(n-1)",
+                            "2^(n-1)"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "2^(n-1)",
+                        "topic": "Flow control",
+                        "difficulty": "Hard"
+                    },
+                    {
+                        "q_id": "P2-U9-2023-Q4",
+                        "question": "IPv6 addresses are how many bits long?",
+                        "options": [
+                            "32",
+                            "64",
+                            "128",
+                            "256"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "128",
+                        "topic": "IP addressing",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U9-2023-Q5",
+                        "question": "A firewall that filters packets based on application-level data is called:",
+                        "options": [
+                            "Packet filter",
+                            "Stateful firewall",
+                            "Application gateway (proxy)",
+                            "Circuit-level gateway"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Application gateway (proxy)",
+                        "topic": "Network security",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U9-2023-Q6",
+                        "question": "The Hamming distance between 101010 and 010101 is:",
+                        "options": [
+                            "3",
+                            "6",
+                            "2",
+                            "4"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "6",
+                        "topic": "Error detection",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P2-U9-2024-Q1",
+                        "question": "NAT (Network Address Translation) is used to:",
+                        "options": [
+                            "Encrypt data",
+                            "Map private IP addresses to public IP addresses",
+                            "Route packets between networks",
+                            "Filter packets"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Map private IP addresses to public IP addresses",
+                        "topic": "Network layer",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U9-2024-Q2",
+                        "question": "Which protocol is used for secure web communication?",
+                        "options": [
+                            "HTTP",
+                            "FTP",
+                            "HTTPS (HTTP over TLS/SSL)",
+                            "SMTP"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "HTTPS (HTTP over TLS/SSL)",
+                        "topic": "Application layer",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U9-2024-Q3",
+                        "question": "In CRC, if the generator polynomial is x^3 + x + 1, how many bits are added to the message?",
+                        "options": [
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "3",
+                        "topic": "Error detection",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U9-2024-Q4",
+                        "question": "Which of the following is a connectionless transport protocol?",
+                        "options": [
+                            "TCP",
+                            "UDP",
+                            "SCTP",
+                            "DCCP"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "UDP",
+                        "topic": "Transport layer",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U9-2024-Q5",
+                        "question": "The purpose of ARQ (Automatic Repeat reQuest) protocols is:",
+                        "options": [
+                            "Routing",
+                            "Reliable data delivery through retransmission",
+                            "Encryption",
+                            "Addressing"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Reliable data delivery through retransmission",
+                        "topic": "Flow control",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U9-2024-Q6",
+                        "question": "A router operates at which layer of the OSI model?",
+                        "options": [
+                            "Physical layer",
+                            "Data link layer",
+                            "Network layer",
+                            "Transport layer"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Network layer",
+                        "topic": "OSI model",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P2-U9-2025-Q1",
+                        "question": "In CIDR notation, /24 means the subnet mask is:",
+                        "options": [
+                            "255.255.255.0",
+                            "255.255.0.0",
+                            "255.255.255.255",
+                            "255.0.0.0"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "255.255.255.0",
+                        "topic": "Subnetting",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U9-2025-Q2",
+                        "question": "Which topology requires the most cabling for a given number of nodes?",
+                        "options": [
+                            "Bus",
+                            "Ring",
+                            "Star",
+                            "Mesh"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "Mesh",
+                        "topic": "Network topology",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U9-2025-Q3",
+                        "question": "SMTP is used for:",
+                        "options": [
+                            "Web browsing",
+                            "File transfer",
+                            "Sending emails",
+                            "Remote login"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Sending emails",
+                        "topic": "Application layer",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U9-2025-Q4",
+                        "question": "In Diffie-Hellman key exchange, the security relies on:",
+                        "options": [
+                            "Factoring large numbers",
+                            "Discrete logarithm problem",
+                            "Elliptic curves",
+                            "Hash collision"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Discrete logarithm problem",
+                        "topic": "Network security",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U9-2025-Q5",
+                        "question": "The main advantage of fiber optic cable over copper cable is:",
+                        "options": [
+                            "Lower cost",
+                            "Higher bandwidth and immunity to electromagnetic interference",
+                            "Easier installation",
+                            "Shorter maximum distance"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Higher bandwidth and immunity to electromagnetic interference",
+                        "topic": "Physical layer",
+                        "difficulty": "Easy"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 10,
+        "unit_name": "Artificial Intelligence",
+        "description": "Search, knowledge representation, logic, planning, ML, neural networks, NLP, fuzzy logic, agents",
+        "priority": "HIGH",
+        "avg_questions": "5-6",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P2-U10-2021-Q1",
+                        "question": "In AI, the A* search algorithm uses the function f(n) = g(n) + h(n), where h(n) is:",
+                        "options": [
+                            "Actual cost from start to node n",
+                            "Estimated cost from node n to goal (heuristic)",
+                            "Total path cost",
+                            "Depth of the node"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Estimated cost from node n to goal (heuristic)",
+                        "topic": "Search algorithms",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U10-2021-Q2",
+                        "question": "Which of the following is NOT a type of machine learning?",
+                        "options": [
+                            "Supervised learning",
+                            "Unsupervised learning",
+                            "Reinforcement learning",
+                            "Deterministic learning"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "Deterministic learning",
+                        "topic": "Machine learning",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U10-2021-Q3",
+                        "question": "In propositional logic, modus ponens is the rule:",
+                        "options": [
+                            "From A and A→B, infer B",
+                            "From B and A→B, infer A",
+                            "From ¬B and A→B, infer ¬A",
+                            "From A→B and B→C, infer A→C"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "From A and A→B, infer B",
+                        "topic": "Logic in AI",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U10-2021-Q4",
+                        "question": "The Turing test is designed to evaluate a machine's:",
+                        "options": [
+                            "Processing speed",
+                            "Memory capacity",
+                            "Ability to exhibit intelligent behavior indistinguishable from a human",
+                            "Programming efficiency"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Ability to exhibit intelligent behavior indistinguishable from a human",
+                        "topic": "AI fundamentals",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U10-2021-Q5",
+                        "question": "Which search algorithm is guaranteed to find the optimal solution if the heuristic is admissible?",
+                        "options": [
+                            "BFS",
+                            "DFS",
+                            "A* search",
+                            "Hill climbing"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "A* search",
+                        "topic": "Search algorithms",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P2-U10-2022-Q1",
+                        "question": "In a neural network, backpropagation is used to:",
+                        "options": [
+                            "Forward the input through the network",
+                            "Adjust weights to minimize error",
+                            "Initialize the network",
+                            "Select the activation function"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Adjust weights to minimize error",
+                        "topic": "Neural networks",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U10-2022-Q2",
+                        "question": "The 'frame problem' in AI refers to:",
+                        "options": [
+                            "Difficulty in representing frames in video",
+                            "The problem of representing the effects of actions without explicitly stating all non-effects",
+                            "Issues with display resolution",
+                            "Network packet framing"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "The problem of representing the effects of actions without explicitly stating all non-effects",
+                        "topic": "Knowledge representation",
+                        "difficulty": "Hard"
+                    },
+                    {
+                        "q_id": "P2-U10-2022-Q3",
+                        "question": "Fuzzy logic differs from classical (Boolean) logic because:",
+                        "options": [
+                            "It uses only 0 and 1",
+                            "Truth values can be any real number between 0 and 1",
+                            "It doesn't use logic at all",
+                            "It only works with numbers"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Truth values can be any real number between 0 and 1",
+                        "topic": "Fuzzy logic",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U10-2022-Q4",
+                        "question": "In NLP, stemming is the process of:",
+                        "options": [
+                            "Translating text",
+                            "Reducing words to their root/stem form",
+                            "Generating new words",
+                            "Counting word frequency"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Reducing words to their root/stem form",
+                        "topic": "Natural language processing",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U10-2022-Q5",
+                        "question": "The alpha-beta pruning technique is used to improve which algorithm?",
+                        "options": [
+                            "A* search",
+                            "Minimax algorithm",
+                            "Breadth-first search",
+                            "Hill climbing"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Minimax algorithm",
+                        "topic": "Game playing",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "June 2023",
+                "questions": [
+                    {
+                        "q_id": "P2-U10-2023-Q1",
+                        "question": "In machine learning, overfitting occurs when:",
+                        "options": [
+                            "The model performs well on training data but poorly on test data",
+                            "The model is too simple",
+                            "The model has high bias",
+                            "The training data is insufficient"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "The model performs well on training data but poorly on test data",
+                        "topic": "Machine learning",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U10-2023-Q2",
+                        "question": "Prolog is primarily based on which type of logic?",
+                        "options": [
+                            "Propositional logic",
+                            "First-order predicate logic (Horn clauses)",
+                            "Modal logic",
+                            "Temporal logic"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "First-order predicate logic (Horn clauses)",
+                        "topic": "AI languages",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U10-2023-Q3",
+                        "question": "An agent that acts to maximize its performance measure based on past percepts is called:",
+                        "options": [
+                            "Simple reflex agent",
+                            "Model-based reflex agent",
+                            "Goal-based agent",
+                            "Utility-based agent"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "Utility-based agent",
+                        "topic": "Intelligent agents",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U10-2023-Q4",
+                        "question": "Which activation function outputs values between 0 and 1?",
+                        "options": [
+                            "ReLU",
+                            "Sigmoid",
+                            "Tanh",
+                            "Linear"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Sigmoid",
+                        "topic": "Neural networks",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U10-2023-Q5",
+                        "question": "In fuzzy set theory, the membership function μ_A(x) gives:",
+                        "options": [
+                            "The probability that x belongs to set A",
+                            "The degree of membership of x in fuzzy set A (between 0 and 1)",
+                            "Whether x is in set A or not (0 or 1)",
+                            "The cardinality of set A"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "The degree of membership of x in fuzzy set A (between 0 and 1)",
+                        "topic": "Fuzzy logic",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U10-2023-Q6",
+                        "question": "CNF (Conjunctive Normal Form) in AI refers to:",
+                        "options": [
+                            "A conjunction of clauses, where each clause is a disjunction of literals",
+                            "A disjunction of conjunctions",
+                            "Any logical formula",
+                            "A single literal"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "A conjunction of clauses, where each clause is a disjunction of literals",
+                        "topic": "Logic in AI",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P2-U10-2024-Q1",
+                        "question": "GAN (Generative Adversarial Network) consists of:",
+                        "options": [
+                            "A single neural network",
+                            "A generator and a discriminator network competing with each other",
+                            "A decoder only",
+                            "An encoder only"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "A generator and a discriminator network competing with each other",
+                        "topic": "Deep learning",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U10-2024-Q2",
+                        "question": "In supervised learning, labeled data means:",
+                        "options": [
+                            "Data without any tags",
+                            "Data where each example has an input-output pair (correct answer known)",
+                            "Only input data",
+                            "Only output data"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Data where each example has an input-output pair (correct answer known)",
+                        "topic": "Machine learning",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U10-2024-Q3",
+                        "question": "The resolution principle in AI is used for:",
+                        "options": [
+                            "Image resolution",
+                            "Automated theorem proving (mechanical proof)",
+                            "Decision trees",
+                            "Neural network training"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Automated theorem proving (mechanical proof)",
+                        "topic": "Logic in AI",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U10-2024-Q4",
+                        "question": "Which of the following is an unsupervised learning algorithm?",
+                        "options": [
+                            "Linear regression",
+                            "Logistic regression",
+                            "K-means clustering",
+                            "Decision trees"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "K-means clustering",
+                        "topic": "Machine learning",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U10-2024-Q5",
+                        "question": "In reinforcement learning, the agent learns by:",
+                        "options": [
+                            "Studying labeled examples",
+                            "Finding patterns in unlabeled data",
+                            "Receiving rewards or penalties based on actions taken in an environment",
+                            "Being explicitly programmed with rules"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Receiving rewards or penalties based on actions taken in an environment",
+                        "topic": "Machine learning",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P2-U10-2025-Q1",
+                        "question": "GPT (Generative Pre-trained Transformer) is based on which architecture?",
+                        "options": [
+                            "RNN",
+                            "CNN",
+                            "Transformer",
+                            "LSTM only"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Transformer",
+                        "topic": "Deep learning",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U10-2025-Q2",
+                        "question": "In AI, the PEAS framework stands for:",
+                        "options": [
+                            "Performance, Education, Actuators, Sensors",
+                            "Performance, Environment, Actuators, Sensors",
+                            "Programming, Environment, AI, Systems",
+                            "Process, Evaluation, AI, Software"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Performance, Environment, Actuators, Sensors",
+                        "topic": "Intelligent agents",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P2-U10-2025-Q3",
+                        "question": "Bayesian inference is based on:",
+                        "options": [
+                            "Frequentist statistics only",
+                            "Bayes' theorem (updating prior probabilities with evidence)",
+                            "Neural networks",
+                            "Decision trees"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Bayes' theorem (updating prior probabilities with evidence)",
+                        "topic": "Uncertainty in AI",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U10-2025-Q4",
+                        "question": "Which algorithm is used for dimensionality reduction?",
+                        "options": [
+                            "K-means",
+                            "PCA (Principal Component Analysis)",
+                            "KNN",
+                            "Linear regression"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "PCA (Principal Component Analysis)",
+                        "topic": "Machine learning",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P2-U10-2025-Q5",
+                        "question": "A perceptron is a:",
+                        "options": [
+                            "Multi-layer neural network",
+                            "Single-layer neural network (linear classifier)",
+                            "Convolutional neural network",
+                            "Recurrent neural network"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Single-layer neural network (linear classifier)",
+                        "topic": "Neural networks",
+                        "difficulty": "Easy"
+                    }
+                ]
+            }
+        }
+    }
+]

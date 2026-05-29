@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UGC NET - Practice Exam</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f172a; color: #e2e8f0; min-height: 100vh; }
+.container { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+
+/* Screen management */
+.screen { display: none; }
+.screen.active { display: block; }
+
+/* Config Screen */
+.config-card { background: #1e293b; border-radius: 16px; padding: 32px; border: 1px solid #334155; }
+.config-card h1 { font-size: 1.8rem; color: #f1f5f9; margin-bottom: 4px; }
+.config-card .subtitle { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; }
+
+.section { margin-bottom: 24px; }
+.section-label { display: block; font-weight: 600; font-size: 0.85rem; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 10px; }
+
+.chip-group { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { padding: 8px 16px; border-radius: 20px; font-size: 0.85rem; cursor: pointer; border: 1.5px solid #334155; background: #0f172a; color: #cbd5e1; transition: all 0.15s; user-select: none; }
+.chip:hover { border-color: #6366f1; color: #e2e8f0; }
+.chip.selected { background: #4f46e5; border-color: #6366f1; color: #fff; }
+.chip .count { font-size: 0.75rem; opacity: 0.7; margin-left: 4px; }
+
+.select-row { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+.select-row label { display: flex; align-items: center; gap: 8px; font-size: 0.9rem; color: #cbd5e1; cursor: pointer; }
+.select-row input[type="number"] { width: 80px; padding: 8px 12px; border-radius: 8px; border: 1.5px solid #334155; background: #0f172a; color: #e2e8f0; font-size: 0.9rem; text-align: center; }
+.select-row input[type="number"]:focus { outline: none; border-color: #6366f1; }
+
+.toggle-group { display: flex; gap: 8px; }
+.toggle-btn { flex: 1; padding: 10px 20px; border-radius: 10px; border: 1.5px solid #334155; background: #0f172a; color: #cbd5e1; cursor: pointer; font-size: 0.9rem; transition: all 0.15s; text-align: center; }
+.toggle-btn:hover { border-color: #6366f1; }
+.toggle-btn.selected { background: #4f46e5; border-color: #6366f1; color: #fff; }
+
+.info-bar { background: #0f172a; border-radius: 10px; padding: 14px 18px; font-size: 0.85rem; color: #94a3b8; display: flex; gap: 24px; flex-wrap: wrap; border: 1px solid #334155; margin-bottom: 24px; }
+.info-bar span { color: #e2e8f0; font-weight: 600; }
+
+.btn { padding: 12px 28px; border-radius: 10px; font-size: 1rem; font-weight: 600; cursor: pointer; border: none; transition: all 0.15s; }
+.btn-primary { background: #4f46e5; color: #fff; width: 100%; }
+.btn-primary:hover { background: #4338ca; }
+.btn-primary:disabled { background: #334155; color: #64748b; cursor: not-allowed; }
+.btn-outline { background: transparent; border: 1.5px solid #334155; color: #cbd5e1; }
+.btn-outline:hover { border-color: #6366f1; color: #e2e8f0; }
+.btn-danger { background: #dc2626; color: #fff; }
+.btn-danger:hover { background: #b91c1c; }
+.btn-success { background: #16a34a; color: #fff; }
+.btn-success:hover { background: #15803d; }
+
+/* Exam Screen */
+.exam-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding: 16px 20px; background: #1e293b; border-radius: 14px; border: 1px solid #334155; margin-bottom: 20px; position: sticky; top: 16px; z-index: 10; }
+.exam-header .timer { font-size: 1.3rem; font-weight: 700; color: #f59e0b; font-variant-numeric: tabular-nums; }
+.exam-header .timer.warning { color: #ef4444; animation: pulse 1s infinite; }
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.5; } }
+.exam-header .progress-text { font-size: 0.9rem; color: #94a3b8; }
+
+.question-card { background: #1e293b; border-radius: 14px; padding: 28px; border: 1px solid #334155; margin-bottom: 16px; }
+.question-meta { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+.badge { padding: 3px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 600; }
+.badge-unit { background: #312e81; color: #c7d2fe; }
+.badge-year { background: #1e3a5f; color: #93c5fd; }
+.badge-difficulty { background: #3b3b1f; color: #fde68a; }
+.badge-topic { background: #1e293b; color: #94a3b8; border: 1px solid #334155; }
+
+.question-text { font-size: 1.1rem; line-height: 1.6; color: #f1f5f9; margin-bottom: 24px; }
+
+.options-list { display: flex; flex-direction: column; gap: 10px; }
+.option-item { display: flex; align-items: flex-start; gap: 12px; padding: 14px 18px; border-radius: 10px; border: 1.5px solid #334155; background: #0f172a; cursor: pointer; transition: all 0.15s; }
+.option-item:hover { border-color: #6366f1; background: #1e1b4b; }
+.option-item.selected { border-color: #6366f1; background: #312e81; }
+.option-item.correct { border-color: #16a34a; background: #14532d; }
+.option-item.incorrect { border-color: #dc2626; background: #450a0a; }
+.option-radio { width: 20px; height: 20px; border-radius: 50%; border: 2px solid #475569; flex-shrink: 0; margin-top: 2px; display: flex; align-items: center; justify-content: center; }
+.option-item.selected .option-radio { border-color: #818cf8; }
+.option-item.selected .option-radio::after { content: ''; width: 10px; height: 10px; border-radius: 50%; background: #818cf8; }
+.option-item.correct .option-radio { border-color: #4ade80; }
+.option-item.correct .option-radio::after { background: #4ade80; }
+.option-item.incorrect .option-radio { border-color: #f87171; }
+.option-item.incorrect .option-radio::after { background: #f87171; }
+.option-text { line-height: 1.5; flex: 1; }
+
+.nav-bar { display: flex; gap: 12px; flex-wrap: wrap; justify-content: space-between; align-items: center; margin-top: 16px; }
+.nav-btns { display: flex; gap: 8px; }
+
+.palette-section { margin-top: 24px; }
+.palette-section h3 { font-size: 0.85rem; color: #94a3b8; margin-bottom: 10px; }
+.question-palette { display: flex; flex-wrap: wrap; gap: 6px; }
+.palette-dot { width: 36px; height: 36px; border-radius: 8px; border: 1.5px solid #334155; background: #0f172a; color: #64748b; display: flex; align-items: center; justify-content: center; font-size: 0.75rem; cursor: pointer; transition: all 0.15s; }
+.palette-dot:hover { border-color: #6366f1; }
+.palette-dot.answered { background: #312e81; border-color: #6366f1; color: #c7d2fe; }
+.palette-dot.reviewed { background: #7c2d12; border-color: #ea580c; color: #fed7aa; }
+.palette-dot.current { border-color: #f59e0b; box-shadow: 0 0 0 2px rgba(245,158,11,0.3); }
+
+.submit-area { margin-top: 20px; text-align: right; }
+.submit-area .btn-danger { padding: 12px 32px; }
+
+/* Results Screen */
+.results-card { background: #1e293b; border-radius: 16px; padding: 32px; border: 1px solid #334155; }
+.score-circle { width: 140px; height: 140px; border-radius: 50%; margin: 0 auto 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 6px solid #4f46e5; }
+.score-circle .score-num { font-size: 2.5rem; font-weight: 800; color: #f1f5f9; }
+.score-circle .score-label { font-size: 0.8rem; color: #94a3b8; }
+.score-detail { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; margin-bottom: 28px; }
+.score-item { text-align: center; }
+.score-item .val { font-size: 1.3rem; font-weight: 700; color: #e2e8f0; }
+.score-item .lbl { font-size: 0.8rem; color: #94a3b8; }
+
+.unit-breakdown { margin-bottom: 28px; }
+.unit-breakdown h3 { font-size: 0.95rem; color: #e2e8f0; margin-bottom: 12px; }
+.breakdown-row { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; font-size: 0.85rem; }
+.breakdown-name { flex: 0 0 180px; color: #cbd5e1; }
+.breakdown-bar { flex: 1; height: 8px; background: #0f172a; border-radius: 4px; overflow: hidden; }
+.breakdown-fill { height: 100%; border-radius: 4px; transition: width 0.6s; }
+.breakdown-score { color: #94a3b8; font-size: 0.8rem; }
+
+.review-section { margin-top: 24px; }
+.review-filter { display: flex; gap: 8px; margin-bottom: 16px; }
+.review-filter .chip { font-size: 0.8rem; }
+
+.review-item { background: #0f172a; border-radius: 12px; padding: 20px; border: 1px solid #334155; margin-bottom: 12px; }
+.review-item .q-header { display: flex; gap: 10px; align-items: center; margin-bottom: 10px; }
+.review-status { padding: 3px 10px; border-radius: 8px; font-size: 0.75rem; font-weight: 600; }
+.review-status.correct { background: #14532d; color: #4ade80; }
+.review-status.wrong { background: #450a0a; color: #f87171; }
+.review-status.unattempted { background: #1e293b; color: #94a3b8; }
+
+.retake-btns { display: flex; gap: 12px; margin-top: 28px; }
+
+@media (max-width: 600px) {
+  .config-card, .question-card, .results-card { padding: 20px; }
+  .exam-header { padding: 12px 14px; }
+  .question-text { font-size: 1rem; }
+  .option-item { padding: 12px 14px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- ==================== CONFIG SCREEN ==================== -->
+  <div id="screen-config" class="screen active">
+    <div class="config-card">
+      <h1 id="config-title">UGC NET Paper 1</h1>
+      <p class="subtitle">Previous Year Questions Practice Exam</p>
+
+      <div class="section">
+        <span class="section-label">Paper</span>
+        <div class="toggle-group" id="paper-toggle">
+          <button class="toggle-btn selected" data-paper="1">Paper 1 (General)</button>
+          <button class="toggle-btn" data-paper="2cs">Paper 2 (Computer Science)</button>
+        </div>
+      </div>
+
+      <div class="section">
+        <span class="section-label">Units</span>
+        <div class="chip-group" id="unit-chips"></div>
+      </div>
+
+      <div class="section">
+        <span class="section-label">Years</span>
+        <div class="chip-group" id="year-chips"></div>
+      </div>
+
+      <div class="section">
+        <span class="section-label">Questions</span>
+        <div class="select-row">
+          <input type="number" id="question-limit" value="50" min="5" max="250">
+          <span style="font-size:0.85rem;color:#94a3b8;">questions</span>
+        </div>
+      </div>
+
+      <div class="section">
+        <span class="section-label">Mode</span>
+        <div class="toggle-group" id="mode-toggle">
+          <button class="toggle-btn selected" data-mode="timed">Timed</button>
+          <button class="toggle-btn" data-mode="untimed">Untimed Practice</button>
+          <button class="toggle-btn" data-mode="practice">Practice</button>
+        </div>
+      </div>
+
+      <div class="section" id="time-section">
+        <span class="section-label">Time Limit</span>
+        <div class="select-row">
+          <input type="number" id="time-limit" value="60" min="5" max="180">
+          <span style="font-size:0.85rem;color:#94a3b8;">minutes</span>
+        </div>
+      </div>
+
+      <div class="info-bar" id="info-bar">
+        <div>Available: <span id="available-count">0</span></div>
+        <div>Selected: <span id="selected-count">0</span></div>
+        <div>Will ask: <span id="will-ask-count">0</span></div>
+      </div>
+
+      <button class="btn btn-primary" id="start-btn" disabled>Start Exam</button>
+    </div>
+  </div>
+
+  <!-- ==================== EXAM SCREEN ==================== -->
+  <div id="screen-exam" class="screen">
+    <div class="exam-header">
+      <div id="exam-timer" class="timer">--:--</div>
+      <div class="progress-text">
+        Question <strong id="q-current-num">1</strong> of <strong id="q-total-num">0</strong>
+      </div>
+      <button class="btn btn-outline" id="mark-review-btn" style="font-size:0.85rem;padding:8px 16px;">
+        ⚑ Mark for Review
+      </button>
+    </div>
+
+    <div class="question-card" id="question-card"></div>
+
+    <div class="nav-bar">
+      <div class="nav-btns">
+        <button class="btn btn-outline" id="prev-btn" disabled>← Previous</button>
+        <button class="btn btn-outline" id="next-btn">Next →</button>
+      </div>
+    </div>
+
+    <div class="palette-section">
+      <h3>Question Palette</h3>
+      <div class="question-palette" id="question-palette"></div>
+      <div style="display:flex;gap:16px;margin-top:8px;font-size:0.75rem;color:#94a3b8;">
+        <span>⬤ Answered</span>
+        <span>⬤ Marked for Review</span>
+        <span>⬤ Not Visited</span>
+      </div>
+    </div>
+
+    <div class="submit-area">
+      <button class="btn btn-danger" id="submit-btn">Submit Exam</button>
+    </div>
+  </div>
+
+  <!-- ==================== RESULTS SCREEN ==================== -->
+  <div id="screen-results" class="screen">
+    <div class="results-card" id="results-content"></div>
+  </div>
+
+</div>
+
+<script>
+// ===================== APP STATE =====================
+const state = {
+  currentPaper: '1',
+  data: null,
+  allQuestions: [],       // flat array of all q objects + unit/year metadata
+  filteredQuestions: [],  // after unit/year filtering
+  examQuestions: [],      // final N shuffled questions
+  selectedUnits: new Set(),
+  selectedYears: new Set(),
+  questionLimit: 50,
+  timed: true,
+  practiceMode: false,
+  timeLimit: 60,
+  currentIndex: 0,
+  answers: {},
+  reviewed: new Set(),
+  timeRemaining: 0,
+  timerInterval: null,
+  examActive: false,
+};
+
+// ===================== LOAD JSON =====================
+const PAPER_FILES = {
+  '1': 'UGC_NET_Paper1_PYQs.json',
+  '2cs': 'UGC_NET_Paper2_CS_PYQs.json',
+};
+const PAPER_TITLES = {
+  '1': 'UGC NET Paper 1',
+  '2cs': 'UGC NET Paper 2 — Computer Science & Applications',
+};
+
+async function loadJSON() {
+  const file = PAPER_FILES[state.currentPaper];
+  try {
+    const resp = await fetch(file);
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    state.data = await resp.json();
+    flattenQuestions();
+    initConfigUI();
+  } catch (err) {
+    document.getElementById('screen-config').innerHTML = `
+      <div class="config-card" style="text-align:center;padding:60px 32px;">
+        <p style="font-size:1.2rem;color:#f87171;margin-bottom:12px;">Failed to load questions</p>
+        <p style="color:#94a3b8;">Place <code>${file}</code> in the same folder as this file, then serve via a local server.</p>
+        <p style="color:#64748b;font-size:0.85rem;margin-top:8px;">e.g. <code>npx serve .</code> or <code>python -m http.server 8000</code></p>
+        <p style="color:#e2e8f0;margin-top:16px;">Error: ${err.message}</p>
+      </div>`;
+  }
+}
+
+function flattenQuestions() {
+  state.allQuestions = [];
+  for (const unit of state.data) {
+    for (const [yearKey, yearData] of Object.entries(unit.years)) {
+      for (const q of yearData.questions) {
+        state.allQuestions.push({
+          ...q,
+          unit_id: unit.unit_id,
+          unit_name: unit.unit_name,
+          year: yearKey,
+          session: yearData.session,
+        });
+      }
+    }
+  }
+}
+
+// ===================== CONFIG SCREEN =====================
+function initConfigUI() {
+  // Update title
+  document.getElementById('config-title').textContent = PAPER_TITLES[state.currentPaper];
+
+  // Unit chips
+  const unitChips = document.getElementById('unit-chips');
+  unitChips.innerHTML = ''; // Clear any previous
+  const units = state.data.map(u => ({ id: u.unit_id, name: u.unit_name, count: 0 }));
+  // Count questions per unit
+  for (const q of state.allQuestions) {
+    const u = units.find(x => x.id === q.unit_id);
+    if (u) u.count++;
+  }
+  // Select all by default
+  for (const u of units) state.selectedUnits.add(u.id);
+
+  for (const u of units) {
+    const chip = document.createElement('span');
+    chip.className = 'chip selected';
+    chip.dataset.unitId = u.id;
+    chip.innerHTML = `${u.name} <span class="count">(${u.count})</span>`;
+    chip.addEventListener('click', () => {
+      if (state.selectedUnits.has(u.id)) {
+        state.selectedUnits.delete(u.id);
+        chip.classList.remove('selected');
+      } else {
+        state.selectedUnits.add(u.id);
+        chip.classList.add('selected');
+      }
+      updateConfigInfo();
+    });
+    unitChips.appendChild(chip);
+  }
+
+  // Year chips
+  const yearChips = document.getElementById('year-chips');
+  yearChips.innerHTML = '';
+  const yearSet = new Set(state.allQuestions.map(q => q.year));
+  const sortedYears = [...yearSet].sort();
+  for (const y of sortedYears) state.selectedYears.add(y);
+
+  for (const y of sortedYears) {
+    const count = state.allQuestions.filter(q => q.year === y).length;
+    const chip = document.createElement('span');
+    chip.className = 'chip selected';
+    chip.dataset.year = y;
+    chip.innerHTML = `${y} <span class="count">(${count})</span>`;
+    chip.addEventListener('click', () => {
+      if (state.selectedYears.has(y)) {
+        state.selectedYears.delete(y);
+        chip.classList.remove('selected');
+      } else {
+        state.selectedYears.add(y);
+        chip.classList.add('selected');
+      }
+      updateConfigInfo();
+    });
+    yearChips.appendChild(chip);
+  }
+
+  // Question limit
+  const qLimit = document.getElementById('question-limit');
+  qLimit.addEventListener('input', () => {
+    state.questionLimit = Math.max(1, Math.min(250, parseInt(qLimit.value) || 50));
+    updateConfigInfo();
+  });
+  state.questionLimit = parseInt(qLimit.value) || 50;
+
+  // Mode toggle
+  document.getElementById('mode-toggle').addEventListener('click', (e) => {
+    if (!e.target.classList.contains('toggle-btn')) return;
+    document.querySelectorAll('#mode-toggle .toggle-btn').forEach(b => b.classList.remove('selected'));
+    e.target.classList.add('selected');
+    state.timed = e.target.dataset.mode === 'timed';
+    state.practiceMode = e.target.dataset.mode === 'practice';
+    document.getElementById('time-section').style.display = (state.timed || state.practiceMode) ? 'block' : 'none';
+    if (state.practiceMode) {
+      document.getElementById('time-section').style.display = 'none';
+    }
+    updateConfigInfo();
+  });
+
+  // Time limit
+  const tLimit = document.getElementById('time-limit');
+  tLimit.addEventListener('input', () => {
+    state.timeLimit = Math.max(5, Math.min(180, parseInt(tLimit.value) || 60));
+  });
+
+  // Start button
+  document.getElementById('start-btn').addEventListener('click', startExam);
+
+  updateConfigInfo();
+}
+
+function updateConfigInfo() {
+  state.filteredQuestions = state.allQuestions.filter(
+    q => state.selectedUnits.has(q.unit_id) && state.selectedYears.has(q.year)
+  );
+  const available = state.filteredQuestions.length;
+  const willAsk = Math.min(available, state.questionLimit);
+
+  document.getElementById('available-count').textContent = available;
+  document.getElementById('selected-count').textContent = `${state.selectedUnits.size} units, ${state.selectedYears.size} years`;
+  document.getElementById('will-ask-count').textContent = willAsk;
+
+  const startBtn = document.getElementById('start-btn');
+  const actionLabel = state.practiceMode ? 'Start Practice' : 'Start Exam';
+  startBtn.disabled = available === 0;
+  if (available === 0) {
+    startBtn.textContent = 'No questions available — select units & years';
+  } else {
+    startBtn.textContent = `${actionLabel} (${willAsk} questions)`;
+  }
+}
+
+// ===================== START EXAM =====================
+function startExam() {
+  // Shuffle and pick
+  const shuffled = [...state.filteredQuestions].sort(() => Math.random() - 0.5);
+  state.examQuestions = shuffled.slice(0, state.questionLimit);
+  state.currentIndex = 0;
+  state.answers = {};
+  state.reviewed = new Set();
+  state.feedbackShown = {};
+  state.examActive = true;
+
+  // Switch screen
+  document.getElementById('screen-config').classList.remove('active');
+  document.getElementById('screen-results').classList.remove('active');
+  document.getElementById('screen-exam').classList.add('active');
+
+  document.getElementById('q-total-num').textContent = state.examQuestions.length;
+
+  // Submit button text
+  document.getElementById('submit-btn').textContent = state.practiceMode ? 'End Practice Session' : 'Submit Exam';
+
+  // Timer - hidden in practice mode
+  if (state.timed) {
+    state.timeRemaining = state.timeLimit * 60;
+    document.getElementById('exam-timer').style.display = '';
+    updateTimerDisplay();
+    clearInterval(state.timerInterval);
+    state.timerInterval = setInterval(tickTimer, 1000);
+  } else {
+    document.getElementById('exam-timer').style.display = 'none';
+  }
+
+  renderPalette();
+  renderQuestion();
+}
+
+function tickTimer() {
+  if (!state.examActive) return;
+  state.timeRemaining--;
+  if (state.timeRemaining <= 0) {
+    state.timeRemaining = 0;
+    updateTimerDisplay();
+    submitExam();
+    return;
+  }
+  updateTimerDisplay();
+  if (state.timeRemaining <= 300) {
+    document.getElementById('exam-timer').classList.add('warning');
+  }
+}
+
+function updateTimerDisplay() {
+  const m = Math.floor(state.timeRemaining / 60);
+  const s = state.timeRemaining % 60;
+  document.getElementById('exam-timer').textContent = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+}
+
+// ===================== RENDER EXAM =====================
+function renderQuestion() {
+  const q = state.examQuestions[state.currentIndex];
+  if (!q) return;
+
+  document.getElementById('q-current-num').textContent = state.currentIndex + 1;
+
+  const selectedAnswer = state.answers[q.q_id];
+  const isReviewed = state.reviewed.has(q.q_id);
+  const reviewBtn = document.getElementById('mark-review-btn');
+  const feedbackShown = state.feedbackShown ? state.feedbackShown[q.q_id] : false;
+  const isPractice = state.practiceMode;
+
+  if (isPractice) {
+    reviewBtn.style.display = 'none';
+  } else {
+    reviewBtn.style.display = '';
+    reviewBtn.textContent = isReviewed ? '★ Unmark Review' : '☆ Mark for Review';
+    reviewBtn.style.background = isReviewed ? '#7c2d12' : '';
+    reviewBtn.style.borderColor = isReviewed ? '#ea580c' : '';
+  }
+
+  document.getElementById('prev-btn').disabled = state.currentIndex === 0;
+  const nextBtn = document.getElementById('next-btn');
+  nextBtn.textContent = state.currentIndex === state.examQuestions.length - 1 ? 'Finish ↲' : 'Next →';
+
+  const card = document.getElementById('question-card');
+  const letters = ['A', 'B', 'C', 'D', 'E'];
+
+  const diffClass = { 'Easy': '#4ade80', 'Medium': '#facc15', 'Hard': '#f87171' };
+  const diffColor = diffClass[q.difficulty] || '#94a3b8';
+
+  card.innerHTML = `
+    <div class="question-meta">
+      <span class="badge badge-unit">${q.unit_name}</span>
+      <span class="badge badge-year">${q.year} · ${q.session}</span>
+      <span class="badge badge-topic">${q.topic}</span>
+      <span class="badge badge-difficulty" style="color:${diffColor}">${q.difficulty}</span>
+    </div>
+    <div class="question-text">${q.question}</div>
+    <div class="options-list">
+      ${q.options.map((opt, i) => {
+        let cls = '';
+        if (feedbackShown) {
+          if (i === q.correct_answer) cls = ' correct';
+          else if (selectedAnswer === i && selectedAnswer !== q.correct_answer) cls = ' incorrect';
+        } else if (selectedAnswer === i) {
+          cls = ' selected';
+        }
+        return `
+          <div class="option-item${cls}" data-index="${i}">
+            <div class="option-radio"></div>
+            <div class="option-text">${letters[i]}. ${opt} ${feedbackShown && i === q.correct_answer ? '<span style="color:#4ade80;font-size:0.8rem;"> ✓ Correct</span>' : ''}</div>
+          </div>`;
+      }).join('')}
+    </div>
+    ${isPractice ? `
+      <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap;">
+        <button class="btn btn-outline" id="show-answer-btn" style="font-size:0.9rem;padding:10px 20px;" ${selectedAnswer === undefined ? 'disabled' : ''}>
+          ${feedbackShown ? 'Answer Shown' : 'Show Answer'}
+        </button>
+        ${feedbackShown ? `
+          <div style="flex:1;min-width:200px;padding:10px 16px;border-radius:10px;font-size:0.9rem;line-height:1.5;
+            ${selectedAnswer === q.correct_answer
+              ? 'background:rgba(22,163,74,0.15);border:1px solid rgba(22,163,74,0.4);color:#4ade80;'
+              : 'background:rgba(220,38,38,0.1);border:1px solid rgba(220,38,38,0.3);color:#f87171;'}">
+            ${selectedAnswer === q.correct_answer
+              ? '✅ Correct!'
+              : `❌ Incorrect! The right answer is <strong>${letters[q.correct_answer]}. ${q.correct_answer_text}</strong>`}
+          </div>
+        ` : ''}
+      </div>
+    ` : ''}
+  `;
+
+  // Option click handlers
+  if (!feedbackShown) {
+    card.querySelectorAll('.option-item').forEach(el => {
+      el.addEventListener('click', () => {
+        const idx = parseInt(el.dataset.index);
+        state.answers[q.q_id] = idx;
+        state.reviewed.delete(q.q_id);
+        renderQuestion();
+        renderPalette();
+      });
+    });
+  }
+
+  // Show answer button
+  if (isPractice) {
+    const showBtn = document.getElementById('show-answer-btn');
+    if (showBtn && !showBtn.disabled) {
+      showBtn.addEventListener('click', () => {
+        if (!state.feedbackShown) state.feedbackShown = {};
+        state.feedbackShown[q.q_id] = true;
+        renderQuestion();
+      });
+    }
+  }
+
+  renderPalette();
+}
+
+function renderPalette() {
+  const palette = document.getElementById('question-palette');
+  palette.innerHTML = state.examQuestions.map((q, i) => {
+    let cls = '';
+    if (i === state.currentIndex) cls += ' current';
+    if (state.practiceMode) {
+      if (state.feedbackShown && state.feedbackShown[q.q_id]) {
+        if (state.answers[q.q_id] === q.correct_answer) cls += ' answered';
+        else cls += ' reviewed';
+      }
+    } else {
+      if (state.reviewed.has(q.q_id)) cls += ' reviewed';
+      else if (state.answers[q.q_id] !== undefined) cls += ' answered';
+    }
+    return `<div class="palette-dot${cls}" data-index="${i}">${i + 1}</div>`;
+  }).join('');
+
+  palette.querySelectorAll('.palette-dot').forEach(dot => {
+    dot.addEventListener('click', () => {
+      state.currentIndex = parseInt(dot.dataset.index);
+      renderQuestion();
+    });
+  });
+}
+
+// ===================== PAPER SWITCHER =====================
+document.getElementById('paper-toggle').addEventListener('click', async (e) => {
+  if (!e.target.classList.contains('toggle-btn')) return;
+  const paper = e.target.dataset.paper;
+  if (paper === state.currentPaper) return;
+  state.currentPaper = paper;
+  document.querySelectorAll('#paper-toggle .toggle-btn').forEach(b => b.classList.remove('selected'));
+  e.target.classList.add('selected');
+  state.data = null;
+  state.allQuestions = [];
+  state.selectedUnits.clear();
+  state.selectedYears.clear();
+  document.getElementById('unit-chips').innerHTML = '';
+  document.getElementById('year-chips').innerHTML = '';
+  await loadJSON();
+});
+
+// ===================== NAVIGATION =====================
+document.getElementById('prev-btn').addEventListener('click', () => {
+  if (state.currentIndex > 0) {
+    state.currentIndex--;
+    renderQuestion();
+  }
+});
+
+document.getElementById('next-btn').addEventListener('click', () => {
+  if (state.currentIndex < state.examQuestions.length - 1) {
+    state.currentIndex++;
+    renderQuestion();
+  } else {
+    // Last question, confirm submit
+    if (confirm('You are on the last question. Submit the exam?')) {
+      submitExam();
+    }
+  }
+});
+
+document.getElementById('mark-review-btn').addEventListener('click', () => {
+  const q = state.examQuestions[state.currentIndex];
+  if (!q) return;
+  if (state.reviewed.has(q.q_id)) {
+    state.reviewed.delete(q.q_id);
+  } else {
+    state.reviewed.add(q.q_id);
+  }
+  renderQuestion();
+});
+
+document.getElementById('submit-btn').addEventListener('click', () => {
+  const unanswered = state.examQuestions.length -
+    Object.keys(state.answers).length -
+    state.reviewed.size;
+  let msg = state.practiceMode
+    ? 'End practice session and see results?\n\n'
+    : 'Submit this exam?\n\n';
+  msg += `Total: ${state.examQuestions.length} questions\n`;
+  msg += `Answered: ${Object.keys(state.answers).length}\n`;
+  if (!state.practiceMode) {
+    msg += `Marked for Review: ${state.reviewed.size}\n`;
+    msg += `Not Attempted: ${Math.max(0, unanswered)}`;
+  }
+  if (confirm(msg)) submitExam();
+});
+
+// Keyboard navigation
+document.addEventListener('keydown', (e) => {
+  if (!state.examActive) return;
+  const q = state.examQuestions[state.currentIndex];
+  if (!q) return;
+
+  const feedbackShown = state.feedbackShown && state.feedbackShown[q.q_id];
+  const isPractice = state.practiceMode;
+
+  // Option shortcuts: 1-4 or A-D
+  const keyMap = { '1': 0, '2': 1, '3': 2, '4': 3, '5': 4, 'a': 0, 'b': 1, 'c': 2, 'd': 3, 'e': 4 };
+  if (!feedbackShown && keyMap[e.key] !== undefined && e.key in keyMap) {
+    e.preventDefault();
+    state.answers[q.q_id] = keyMap[e.key];
+    state.reviewed.delete(q.q_id);
+    renderQuestion();
+    renderPalette();
+  }
+  if (isPractice && !feedbackShown && (e.key === 'Enter' || e.key === ' ')) {
+    e.preventDefault();
+    if (state.answers[q.q_id] !== undefined) {
+      if (!state.feedbackShown) state.feedbackShown = {};
+      state.feedbackShown[q.q_id] = true;
+      renderQuestion();
+    }
+  }
+  if (e.key === 'ArrowRight' && !e.ctrlKey) {
+    e.preventDefault();
+    document.getElementById('next-btn').click();
+  }
+  if (e.key === 'ArrowLeft' && !e.ctrlKey) {
+    e.preventDefault();
+    document.getElementById('prev-btn').click();
+  }
+});
+
+// ===================== SUBMIT EXAM =====================
+function submitExam() {
+  state.examActive = false;
+  clearInterval(state.timerInterval);
+
+  document.getElementById('screen-exam').classList.remove('active');
+  document.getElementById('screen-results').classList.add('active');
+
+  renderResults();
+}
+
+function renderResults() {
+  const total = state.examQuestions.length;
+  let correct = 0;
+  let wrong = 0;
+  let unattempted = 0;
+
+  const unitStats = {};
+  const questionResults = [];
+
+  for (const q of state.examQuestions) {
+    const userAnswer = state.answers[q.q_id];
+    const isCorrect = userAnswer === q.correct_answer;
+
+    if (userAnswer === undefined) {
+      unattempted++;
+    } else if (isCorrect) {
+      correct++;
+    } else {
+      wrong++;
+    }
+
+    // Unit stats
+    if (!unitStats[q.unit_name]) {
+      unitStats[q.unit_name] = { total: 0, correct: 0 };
+    }
+    unitStats[q.unit_name].total++;
+    if (isCorrect) unitStats[q.unit_name].correct++;
+
+    questionResults.push({
+      q,
+      userAnswer,
+      isCorrect,
+      attempted: userAnswer !== undefined,
+    });
+  }
+
+  const score = correct; // 1 mark each
+  const percentage = total > 0 ? Math.round((correct / total) * 100) : 0;
+  const timeTaken = state.timed ?
+    `${Math.floor((state.timeLimit * 60 - state.timeRemaining) / 60)}m ${(state.timeLimit * 60 - state.timeRemaining) % 60}s` :
+    'Untimed';
+
+  // Grade
+  let grade, gradeColor;
+  if (percentage >= 80) { grade = 'Excellent'; gradeColor = '#4ade80'; }
+  else if (percentage >= 65) { grade = 'Very Good'; gradeColor = '#a3e635'; }
+  else if (percentage >= 50) { grade = 'Good'; gradeColor = '#facc15'; }
+  else if (percentage >= 35) { grade = 'Needs Work'; gradeColor = '#fb923c'; }
+  else { grade = 'Keep Practicing'; gradeColor = '#f87171'; }
+
+  const content = document.getElementById('results-content');
+  content.innerHTML = `
+    <h2 style="text-align:center;color:#f1f5f9;margin-bottom:4px;">${state.practiceMode ? 'Practice Session Complete' : 'Exam Complete'}</h2>
+    <p style="text-align:center;color:#94a3b8;font-size:0.9rem;margin-bottom:20px;">Time taken: ${timeTaken}</p>
+
+    <div class="score-circle" style="border-color:${gradeColor}">
+      <div class="score-num">${score}/${total}</div>
+      <div class="score-label">${percentage}%</div>
+    </div>
+    <p style="text-align:center;font-size:1.1rem;font-weight:700;color:${gradeColor};margin-bottom:20px;">${grade}</p>
+
+    <div class="score-detail">
+      <div class="score-item"><div class="val" style="color:#4ade80">${correct}</div><div class="lbl">Correct</div></div>
+      <div class="score-item"><div class="val" style="color:#f87171">${wrong}</div><div class="lbl">Wrong</div></div>
+      <div class="score-item"><div class="val" style="color:#94a3b8">${unattempted}</div><div class="lbl">Unattempted</div></div>
+    </div>
+
+    <div class="unit-breakdown">
+      <h3>Unit-wise Performance</h3>
+      ${Object.entries(unitStats)
+        .sort((a, b) => {
+          const pa = a[1].total > 0 ? a[1].correct / a[1].total : 0;
+          const pb = b[1].total > 0 ? b[1].correct / b[1].total : 0;
+          return pb - pa;
+        })
+        .map(([name, stats]) => {
+          const pct = stats.total > 0 ? Math.round((stats.correct / stats.total) * 100) : 0;
+          const barColor = pct >= 70 ? '#4ade80' : pct >= 50 ? '#facc15' : '#f87171';
+          return `
+            <div class="breakdown-row">
+              <div class="breakdown-name">${name}</div>
+              <div class="breakdown-bar"><div class="breakdown-fill" style="width:${pct}%;background:${barColor}"></div></div>
+              <div class="breakdown-score">${stats.correct}/${stats.total} (${pct}%)</div>
+            </div>`;
+        }).join('')}
+    </div>
+
+    <div class="review-section">
+      <h3 style="color:#e2e8f0;margin-bottom:12px;">Question Review</h3>
+      <div class="review-filter" id="review-filter">
+        <span class="chip selected" data-filter="all">All (${total})</span>
+        <span class="chip" data-filter="correct" style="color:#4ade80">Correct (${correct})</span>
+        <span class="chip" data-filter="wrong" style="color:#f87171">Wrong (${wrong})</span>
+        <span class="chip" data-filter="unattempted">Unattempted (${unattempted})</span>
+      </div>
+      <div id="reviews-container">
+        ${renderReviewItems(questionResults, 'all')}
+      </div>
+    </div>
+
+    <div class="retake-btns">
+      <button class="btn btn-primary" onclick="retakeExam()">Take Another Exam</button>
+      <button class="btn btn-outline" onclick="retakeSame()">Retry Same Questions</button>
+    </div>
+  `;
+
+  // Review filter listeners
+  document.querySelectorAll('#review-filter .chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      document.querySelectorAll('#review-filter .chip').forEach(c => c.classList.remove('selected'));
+      chip.classList.add('selected');
+      document.getElementById('reviews-container').innerHTML =
+        renderReviewItems(questionResults, chip.dataset.filter);
+    });
+  });
+}
+
+function renderReviewItems(results, filter) {
+  const letters = ['A', 'B', 'C', 'D', 'E'];
+  let filtered = results;
+  if (filter === 'correct') filtered = results.filter(r => r.attempted && r.isCorrect);
+  else if (filter === 'wrong') filtered = results.filter(r => r.attempted && !r.isCorrect);
+  else if (filter === 'unattempted') filtered = results.filter(r => !r.attempted);
+
+  if (filtered.length === 0) return '<p style="color:#64748b;text-align:center;padding:20px;">No questions in this category</p>';
+
+  return filtered.map((r, i) => {
+    const statusClass = !r.attempted ? 'unattempted' : r.isCorrect ? 'correct' : 'wrong';
+    const statusText = !r.attempted ? 'Unattempted' : r.isCorrect ? 'Correct' : 'Wrong';
+    const userAnsText = r.attempted ? letters[r.userAnswer] + '. ' + r.q.options[r.userAnswer] : '—';
+
+    return `
+      <div class="review-item">
+        <div class="q-header">
+          <span class="badge badge-unit">${r.q.unit_name}</span>
+          <span class="badge badge-topic">${r.q.topic}</span>
+          <span class="review-status ${statusClass}">${statusText}</span>
+        </div>
+        <p style="color:#e2e8f0;margin-bottom:12px;line-height:1.5;">${r.q.q_id}. ${r.q.question}</p>
+        <div class="options-list">
+          ${r.q.options.map((opt, oi) => {
+            let cls = '';
+            if (oi === r.q.correct_answer) cls = ' correct';
+            else if (oi === r.userAnswer && !r.isCorrect) cls = ' incorrect';
+            return `
+              <div class="option-item${cls}">
+                <div class="option-radio"></div>
+                <div class="option-text">${letters[oi]}. ${opt} ${oi === r.q.correct_answer ? '<span style="color:#4ade80;font-size:0.8rem;"> ✓</span>' : ''}</div>
+              </div>`;
+          }).join('')}
+        </div>
+        ${!r.attempted ? `<p style="margin-top:10px;font-size:0.85rem;color:#f59e0b;">You did not attempt this question.</p>` :
+          r.isCorrect ? `<p style="margin-top:10px;font-size:0.85rem;color:#4ade80;">✓ You answered correctly.</p>` :
+          `<p style="margin-top:10px;font-size:0.85rem;color:#f87171;">✗ Your answer: ${userAnsText}<br><span style="color:#4ade80;">Correct: ${letters[r.q.correct_answer]}. ${r.q.correct_answer_text}</span></p>`
+        }
+      </div>`;
+  }).join('');
+}
+
+function retakeExam() {
+  clearInterval(state.timerInterval);
+  state.examActive = false;
+  document.getElementById('screen-results').classList.remove('active');
+  document.getElementById('screen-exam').classList.remove('active');
+  document.getElementById('screen-config').classList.add('active');
+  updateConfigInfo();
+}
+
+function retakeSame() {
+  clearInterval(state.timerInterval);
+  state.examActive = false;
+  state.currentIndex = 0;
+  state.answers = {};
+  state.reviewed = new Set();
+  state.feedbackShown = {};
+  document.getElementById('screen-results').classList.remove('active');
+  document.getElementById('screen-exam').classList.add('active');
+  document.getElementById('q-total-num').textContent = state.examQuestions.length;
+  if (state.timed) {
+    state.timeRemaining = state.timeLimit * 60;
+    document.getElementById('exam-timer').style.display = '';
+    updateTimerDisplay();
+    state.timerInterval = setInterval(tickTimer, 1000);
+  }
+  state.examActive = true;
+  renderPalette();
+  renderQuestion();
+}
+
+// ===================== INIT =====================
+loadJSON();
+</script>
+</body>
+</html>

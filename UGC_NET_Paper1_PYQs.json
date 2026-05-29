@@ -1,0 +1,3940 @@
+[
+    {
+        "unit_id": 1,
+        "unit_name": "Teaching Aptitude",
+        "description": "Teaching concepts, learner characteristics, methods, evaluation systems, Bloom's Taxonomy, CBCS, SWAYAM, MOOCs",
+        "priority": "HIGH",
+        "avg_questions": "5-6",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P1-U1-2021-Q1",
+                        "question": "Which of the following is the most important factor for formulating the curriculum?",
+                        "options": [
+                            "Teachers ability",
+                            "Children's capabilities and needs",
+                            "National ideology",
+                            "Social and cultural ideals"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Children's capabilities and needs",
+                        "topic": "Curriculum formulation",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U1-2021-Q2",
+                        "question": "Teachers should study educational philosophy because:",
+                        "options": [
+                            "They do not know it",
+                            "They do not have their own philosophy",
+                            "Philosophy is the backbone of all disciplines",
+                            "They may improve their work by clarifying their own philosophy"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "They may improve their work by clarifying their own philosophy",
+                        "topic": "Philosophy & teaching",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U1-2021-Q3",
+                        "question": "How should a teacher behave with students?",
+                        "options": [
+                            "General",
+                            "Father",
+                            "Friend",
+                            "Leader"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "Leader",
+                        "topic": "Teacher behavior",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U1-2021-Q4",
+                        "question": "The most accurate statement about teaching machines is that:",
+                        "options": [
+                            "B.F. Skinner began the movement for their use",
+                            "They were designed to replace teachers",
+                            "They are not as efficient as teachers",
+                            "They can be used for all learning programmes"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "B.F. Skinner began the movement for their use",
+                        "topic": "Teaching machines",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U1-2021-Q5",
+                        "question": "The term 'least restrictive environment' refers to the education of the:",
+                        "options": [
+                            "Handicapped",
+                            "Gifted",
+                            "Early Childhood Youngsters",
+                            "Retarded"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Handicapped",
+                        "topic": "Inclusive education",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U1-2021-Q6",
+                        "question": "According to Dewey, education is a:",
+                        "options": [
+                            "Social Need",
+                            "Personal Need",
+                            "Psychological Need",
+                            "Theoretical Need"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Social Need",
+                        "topic": "Philosophy of education",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U1-2021-Q7",
+                        "question": "The major objective of education is:",
+                        "options": [
+                            "Reforming the society",
+                            "Making students disciplined",
+                            "Developing inherent abilities/Powers of students",
+                            "Making Students Followers of Teachers"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Developing inherent abilities/Powers of students",
+                        "topic": "Objectives of education",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U1-2021-Q8",
+                        "question": "A teacher is successful only if he:",
+                        "options": [
+                            "Knows his subject thoroughly well",
+                            "Produces cent percent result",
+                            "Is approachable",
+                            "Publishes papers in journals of repute"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Knows His Subject Thoroughly Well",
+                        "topic": "Effective teaching",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U1-2021-Q9",
+                        "question": "For better interaction with students, the teacher's objective should be:",
+                        "options": [
+                            "Equitable distribution of response time",
+                            "Proximity",
+                            "Affirm or correct student performance",
+                            "All of these"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "All of these",
+                        "topic": "Teacher-student interaction",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U1-2021-Q10",
+                        "question": "In ancient education system, teachers applied psychological principles. They recognized the role of:",
+                        "options": [
+                            "Gurukul type of education",
+                            "Convent system of schooling",
+                            "Sense and perception in teaching and learning",
+                            "All of these"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Sense and perception in teaching and learning",
+                        "topic": "Ancient education",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P1-U1-2022-Q1",
+                        "question": "The process of learning includes which of the following?",
+                        "options": [
+                            "Synthesis and organization of old and new experiences",
+                            "All activities which leave permanent effect",
+                            "Acquisition, retention and modification of experience",
+                            "All of these"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "All of these",
+                        "topic": "Learning process",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U1-2022-Q2",
+                        "question": "A teacher generally asks questions to his pupils during the lecture, why?",
+                        "options": [
+                            "Are students listening attentively?",
+                            "To know which student is brilliant?",
+                            "To know whether students are understanding the lecture",
+                            "To help the students"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "To know whether the students are understanding the lecture or not",
+                        "topic": "Teaching methods",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U1-2022-Q3",
+                        "question": "A teacher commands prestige, authority, esteem and respect. He should make use of it through suggestion. He should NOT try to command respect through:",
+                        "options": [
+                            "Scholarship",
+                            "Punishing and Creating Revolting Situation",
+                            "Experience",
+                            "Tact"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Punishing and Creating Revolting Situation",
+                        "topic": "Teacher authority",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U1-2022-Q4",
+                        "question": "Which characteristic is LEAST concerned with a teacher?",
+                        "options": [
+                            "Command over subject matter",
+                            "Respect from college management",
+                            "Good rapport with students",
+                            "Effective verbal communication"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Respect from college management",
+                        "topic": "Teacher characteristics",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U1-2022-Q5",
+                        "question": "Who can be a good teacher? One who:",
+                        "options": [
+                            "Whose students do not need to ask questions",
+                            "Who answers all questions asked by students",
+                            "Who never encourages children to know something not in curriculum",
+                            "Who always tells students from where they can get answers"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "Who always tells his/her students that from where they can get answers to their queries",
+                        "topic": "Good teacher qualities",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U1-2022-Q6",
+                        "question": "The most important challenge before a teacher is:",
+                        "options": [
+                            "To maintain discipline",
+                            "To make students do homework",
+                            "To prepare question paper",
+                            "To make teaching learning process enjoyable"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "To make teaching learning process enjoyable",
+                        "topic": "Teaching challenges",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U1-2022-Q7",
+                        "question": "Modern Annual Examination System:",
+                        "options": [
+                            "Encourages attaining knowledge by cramming",
+                            "Doesn't encourage regular study",
+                            "Doesn't encourage regular attendance",
+                            "All of these"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "All of these",
+                        "topic": "Evaluation system",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "March 2023",
+                "questions": [
+                    {
+                        "q_id": "P1-U1-2023-Q1",
+                        "question": "Which level of teaching develops critical thinking and problem solving?",
+                        "options": [
+                            "Memory Level",
+                            "Understanding Level",
+                            "Reflective Level",
+                            "All levels"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Reflective Level",
+                        "topic": "Levels of teaching",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U1-2023-Q2",
+                        "question": "CBCS stands for:",
+                        "options": [
+                            "Choice Based Credit System",
+                            "Common Based Credit System",
+                            "Central Board Credit System",
+                            "Combined Board Credit System"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Choice Based Credit System",
+                        "topic": "CBCS",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U1-2023-Q3",
+                        "question": "Bloom's Taxonomy (Revised 2001) has how many levels?",
+                        "options": [
+                            "4",
+                            "5",
+                            "6",
+                            "7"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "6",
+                        "topic": "Bloom's Taxonomy",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U1-2023-Q4",
+                        "question": "SWAYAM stands for:",
+                        "options": [
+                            "Study Webs of Active Learning for Young Aspiring Minds",
+                            "System for Web-based Active Learning",
+                            "Study With Active Young Minds",
+                            "None"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Study Webs of Active Learning for Young Aspiring Minds",
+                        "topic": "SWAYAM",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U1-2023-Q5",
+                        "question": "Formative evaluation is done:",
+                        "options": [
+                            "At the end of course",
+                            "During the course",
+                            "Before the course",
+                            "After admission"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "During the course",
+                        "topic": "Formative evaluation",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P1-U1-2024-Q1",
+                        "question": "The three levels of teaching according to Hunt's Model are:",
+                        "options": [
+                            "Memory, Understanding, Reflective",
+                            "Lower, Middle, Higher",
+                            "Basic, Intermediate, Advanced",
+                            "None"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Memory, Understanding, Reflective",
+                        "topic": "Levels of teaching",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U1-2024-Q2",
+                        "question": "Memory Level of Teaching was developed by:",
+                        "options": [
+                            "Morrison",
+                            "Herbart",
+                            "Hunt",
+                            "Dewey"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Herbart",
+                        "topic": "Teaching models",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U1-2024-Q3",
+                        "question": "Which of the following is NOT a characteristic of Reflective Level Teaching?",
+                        "options": [
+                            "Learner centered",
+                            "Promotes critical thinking",
+                            "Teacher is authoritarian",
+                            "Uses research approaches"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Teacher is authoritarian",
+                        "topic": "Reflective teaching",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U1-2024-Q4",
+                        "question": "MOOCs stands for:",
+                        "options": [
+                            "Massive Open Online Courses",
+                            "Multiple Open Online Classes",
+                            "Massive Open Offline Courses",
+                            "None"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Massive Open Online Courses",
+                        "topic": "MOOCs",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U1-2024-Q5",
+                        "question": "Criterion-referenced test measures:",
+                        "options": [
+                            "Student's performance relative to others",
+                            "Student's performance against fixed standards",
+                            "Class average",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Student's performance against fixed standards",
+                        "topic": "Evaluation types",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P1-U1-2025-Q1",
+                        "question": "Which teaching method is most suitable for large classes with limited time?",
+                        "options": [
+                            "Discussion method",
+                            "Lecture method",
+                            "Project method",
+                            "Demonstration method"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Lecture method",
+                        "topic": "Teaching methods",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U1-2025-Q2",
+                        "question": "Summative evaluation is primarily used for:",
+                        "options": [
+                            "Improving teaching during course",
+                            "Grading and certification",
+                            "Diagnosing learning difficulties",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Grading and certification",
+                        "topic": "Summative evaluation",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U1-2025-Q3",
+                        "question": "A teacher should NOT use which of the following to maintain discipline?",
+                        "options": [
+                            "Positive reinforcement",
+                            "Corporal punishment",
+                            "Class rules",
+                            "Student engagement"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Corporal punishment",
+                        "topic": "Classroom management",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U1-2025-Q4",
+                        "question": "The 4 Quadrant Approach of SWAYAM includes:",
+                        "options": [
+                            "Video lectures, reading material, self-assessment, discussion forum",
+                            "Only video lectures",
+                            "Only tests",
+                            "None"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Video lectures, reading material, self-assessment, discussion forum",
+                        "topic": "SWAYAM",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U1-2025-Q5",
+                        "question": "Which of the following is a learner-centered approach?",
+                        "options": [
+                            "Lecture method",
+                            "Project method",
+                            "Dictation",
+                            "Rote learning"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Project method",
+                        "topic": "Learner-centered teaching",
+                        "difficulty": "Easy"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 2,
+        "unit_name": "Research Aptitude",
+        "description": "Research methods, sampling techniques, hypothesis, research ethics, plagiarism, thesis writing",
+        "priority": "HIGH",
+        "avg_questions": "5-6",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P1-U2-2021-Q1",
+                        "question": "Which of the following is a probability sampling method?",
+                        "options": [
+                            "Convenience sampling",
+                            "Purposive sampling",
+                            "Stratified random sampling",
+                            "Snowball sampling"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Stratified random sampling",
+                        "topic": "Sampling techniques",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U2-2021-Q2",
+                        "question": "Null hypothesis is:",
+                        "options": [
+                            "A statement of no difference",
+                            "A statement of difference",
+                            "An alternative hypothesis",
+                            "None"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "A statement of no difference",
+                        "topic": "Hypothesis",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U2-2021-Q3",
+                        "question": "Action research is:",
+                        "options": [
+                            "Fundamental research",
+                            "Applied research",
+                            "Research to solve immediate practical problems",
+                            "None"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Research to solve immediate practical problems",
+                        "topic": "Types of research",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U2-2021-Q4",
+                        "question": "Which of the following is NOT a step in research process?",
+                        "options": [
+                            "Formulating hypothesis",
+                            "Data collection",
+                            "Personal bias",
+                            "Data analysis"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Personal bias",
+                        "topic": "Research process",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U2-2021-Q5",
+                        "question": "Plagiarism means:",
+                        "options": [
+                            "Using own ideas",
+                            "Using others' work without proper citation",
+                            "Original research",
+                            "Peer review"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Using others' work without proper citation",
+                        "topic": "Research ethics",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P1-U2-2022-Q1",
+                        "question": "Fundamental research is also known as:",
+                        "options": [
+                            "Applied research",
+                            "Basic research",
+                            "Action research",
+                            "Evaluative research"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Basic research",
+                        "topic": "Types of research",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U2-2022-Q2",
+                        "question": "Which sampling technique divides population into subgroups?",
+                        "options": [
+                            "Simple random",
+                            "Stratified",
+                            "Systematic",
+                            "Cluster"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Stratified",
+                        "topic": "Sampling",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U2-2022-Q3",
+                        "question": "Research ethics includes:",
+                        "options": [
+                            "Fabricating data",
+                            "Plagiarism",
+                            "Honest reporting",
+                            "Both B and C"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Honest reporting",
+                        "topic": "Research ethics",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U2-2022-Q4",
+                        "question": "A research hypothesis is:",
+                        "options": [
+                            "A proven fact",
+                            "A tentative statement",
+                            "A conclusion",
+                            "A theory"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "A tentative statement",
+                        "topic": "Hypothesis",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U2-2022-Q5",
+                        "question": "The first step in research is:",
+                        "options": [
+                            "Data collection",
+                            "Formulating problem",
+                            "Report writing",
+                            "Data analysis"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Formulating problem",
+                        "topic": "Research process",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "March 2023",
+                "questions": [
+                    {
+                        "q_id": "P1-U2-2023-Q1",
+                        "question": "Which is a non-probability sampling method?",
+                        "options": [
+                            "Simple random",
+                            "Systematic",
+                            "Quota sampling",
+                            "Stratified"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Quota sampling",
+                        "topic": "Sampling",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U2-2023-Q2",
+                        "question": "Self-plagiarism means:",
+                        "options": [
+                            "Copying from others",
+                            "Reusing one's own published work without citation",
+                            "Original writing",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Reusing one's own published work without citation",
+                        "topic": "Plagiarism",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U2-2023-Q3",
+                        "question": "Qualitative research is characterized by:",
+                        "options": [
+                            "Numerical data",
+                            "Statistical analysis",
+                            "In-depth understanding of phenomena",
+                            "Large samples"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "In-depth understanding of phenomena",
+                        "topic": "Research types",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U2-2023-Q4",
+                        "question": "The format of thesis writing includes:",
+                        "options": [
+                            "Only results",
+                            "Introduction, review, methodology, results, conclusion",
+                            "Only methodology",
+                            "Only conclusion"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Introduction, review, methodology, results, conclusion",
+                        "topic": "Thesis writing",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U2-2023-Q5",
+                        "question": "A directional hypothesis:",
+                        "options": [
+                            "Predicts no relationship",
+                            "Predicts the direction of relationship",
+                            "Is always null",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Predicts the direction of relationship",
+                        "topic": "Hypothesis types",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P1-U2-2024-Q1",
+                        "question": "Which research method is best for studying cause-effect relationships?",
+                        "options": [
+                            "Descriptive",
+                            "Experimental",
+                            "Historical",
+                            "Survey"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Experimental",
+                        "topic": "Research methods",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U2-2024-Q2",
+                        "question": "Systematic sampling involves:",
+                        "options": [
+                            "Random selection",
+                            "Selecting every kth element",
+                            "Convenience selection",
+                            "Judgment selection"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Selecting every kth element",
+                        "topic": "Sampling",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U2-2024-Q3",
+                        "question": "Research ethics committee's role is to:",
+                        "options": [
+                            "Increase funding",
+                            "Protect rights of participants",
+                            "Publish papers",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Protect rights of participants",
+                        "topic": "Research ethics",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U2-2024-Q4",
+                        "question": "The p-value in hypothesis testing:",
+                        "options": [
+                            "Measures effect size",
+                            "Indicates probability of results by chance",
+                            "Is always 1",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Indicates probability of results by chance",
+                        "topic": "Hypothesis testing",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U2-2024-Q5",
+                        "question": "Case study method is a type of:",
+                        "options": [
+                            "Quantitative research",
+                            "Qualitative research",
+                            "Both",
+                            "Neither"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Qualitative research",
+                        "topic": "Research methods",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P1-U2-2025-Q1",
+                        "question": "Which of the following is NOT a characteristic of good research?",
+                        "options": [
+                            "Objectivity",
+                            "Replicability",
+                            "Bias",
+                            "Validity"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Bias",
+                        "topic": "Research characteristics",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U2-2025-Q2",
+                        "question": "Snowball sampling is used when:",
+                        "options": [
+                            "Population is easily accessible",
+                            "Population is hidden/rare",
+                            "Large sample needed",
+                            "Random sampling possible"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Population is hidden/rare",
+                        "topic": "Sampling",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U2-2025-Q3",
+                        "question": "In research, 'reliability' refers to:",
+                        "options": [
+                            "Truthfulness",
+                            "Consistency of results",
+                            "Novelty",
+                            "Complexity"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Consistency of results",
+                        "topic": "Research terminology",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U2-2025-Q4",
+                        "question": "APA style is related to:",
+                        "options": [
+                            "Mathematical formulas",
+                            "Citation and referencing",
+                            "Statistical tests",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Citation and referencing",
+                        "topic": "Research writing",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U2-2025-Q5",
+                        "question": "Field research is conducted:",
+                        "options": [
+                            "In laboratory",
+                            "In natural settings",
+                            "In library",
+                            "Online only"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "In natural settings",
+                        "topic": "Research types",
+                        "difficulty": "Easy"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 3,
+        "unit_name": "Reading Comprehension",
+        "description": "Passage-based questions: fact-based, inferential, main theme, vocabulary in context, author's tone",
+        "priority": "MEDIUM",
+        "avg_questions": "5",
+        "years": {
+            "2021": {
+                "session": "November 2021 - Passage: Education Policy",
+                "questions": [
+                    {
+                        "q_id": "P1-U3-2021-Q1",
+                        "question": "What is the MAIN theme of the passage?",
+                        "options": [
+                            "History of education",
+                            "Need for education reform",
+                            "Technology in education",
+                            "Teacher training"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Need for education reform",
+                        "topic": "Main theme",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U3-2021-Q2",
+                        "question": "According to the passage, which statement is FACTUALLY correct?",
+                        "options": [
+                            "NEP was introduced in 1986",
+                            "NEP 2020 replaces 1986 policy",
+                            "Education is state subject only",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "NEP 2020 replaces 1986 policy",
+                        "topic": "Fact-based",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U3-2021-Q3",
+                        "question": "The author suggests that quality education requires:",
+                        "options": [
+                            "More schools",
+                            "Better infrastructure",
+                            "Holistic development",
+                            "More teachers"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Holistic development",
+                        "topic": "Inference-based",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U3-2021-Q4",
+                        "question": "The word 'multidisciplinary' in the passage means:",
+                        "options": [
+                            "Single subject",
+                            "Multiple subjects integrated",
+                            "No subjects",
+                            "Optional subjects"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Multiple subjects integrated",
+                        "topic": "Vocabulary",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U3-2021-Q5",
+                        "question": "Which inference can be drawn from the passage?",
+                        "options": [
+                            "Education policy never changes",
+                            "NEP 2020 focuses on flexibility",
+                            "Old policy was perfect",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "NEP 2020 focuses on flexibility",
+                        "topic": "Inference",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022 - Passage: Climate Change",
+                "questions": [
+                    {
+                        "q_id": "P1-U3-2022-Q1",
+                        "question": "The passage is mainly about:",
+                        "options": [
+                            "Weather patterns",
+                            "Global warming and its effects",
+                            "Rainfall",
+                            "Seasons"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Global warming and its effects",
+                        "topic": "Main theme",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U3-2022-Q2",
+                        "question": "Which of the following is NOT mentioned in the passage?",
+                        "options": [
+                            "Rising temperatures",
+                            "Melting glaciers",
+                            "Space exploration",
+                            "Sea level rise"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Space exploration",
+                        "topic": "Fact-based",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U3-2022-Q3",
+                        "question": "The author implies that immediate action is needed because:",
+                        "options": [
+                            "Climate change is reversible easily",
+                            "Effects are already visible",
+                            "It's a future problem",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Effects are already visible",
+                        "topic": "Inference",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U3-2022-Q4",
+                        "question": "'Anthropogenic' in the passage refers to:",
+                        "options": [
+                            "Natural causes",
+                            "Human-caused",
+                            "Animal-caused",
+                            "Unknown causes"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Human-caused",
+                        "topic": "Vocabulary",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U3-2022-Q5",
+                        "question": "The tone of the passage can be described as:",
+                        "options": [
+                            "Humorous",
+                            "Alarmist",
+                            "Objective and informative",
+                            "Sarcastic"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Objective and informative",
+                        "topic": "Tone",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "March 2023 - Passage: Digital India",
+                "questions": [
+                    {
+                        "q_id": "P1-U3-2023-Q1",
+                        "question": "The central idea is:",
+                        "options": [
+                            "Technology is harmful",
+                            "Digital transformation of India",
+                            "Only urban development",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Digital transformation of India",
+                        "topic": "Main theme",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U3-2023-Q2",
+                        "question": "Digital literacy is important for:",
+                        "options": [
+                            "Only IT professionals",
+                            "All citizens",
+                            "Only students",
+                            "Only government"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "All citizens",
+                        "topic": "Fact-based",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U3-2023-Q3",
+                        "question": "The passage suggests that UPI has:",
+                        "options": [
+                            "Failed",
+                            "Revolutionized payments",
+                            "Only for rich",
+                            "Is unsafe"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Revolutionized payments",
+                        "topic": "Inference",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U3-2023-Q4",
+                        "question": "'Ubiquitous' means:",
+                        "options": [
+                            "Rare",
+                            "Everywhere",
+                            "Expensive",
+                            "Complex"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Everywhere",
+                        "topic": "Vocabulary",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U3-2023-Q5",
+                        "question": "The author would agree that:",
+                        "options": [
+                            "Digital India is complete",
+                            "More infrastructure needed",
+                            "No need for digital services",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "More infrastructure needed",
+                        "topic": "Author's view",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024 - Passage: Higher Education",
+                "questions": [
+                    {
+                        "q_id": "P1-U3-2024-Q1",
+                        "question": "The passage primarily discusses:",
+                        "options": [
+                            "School education",
+                            "Challenges in higher education",
+                            "Primary education",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Challenges in higher education",
+                        "topic": "Main theme",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U3-2024-Q2",
+                        "question": "GER stands for:",
+                        "options": [
+                            "General Education Rate",
+                            "Gross Enrollment Ratio",
+                            "Government Education Rule",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Gross Enrollment Ratio",
+                        "topic": "Fact-based",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U3-2024-Q3",
+                        "question": "India's GER target by 2035 is:",
+                        "options": [
+                            "25%",
+                            "35%",
+                            "50%",
+                            "75%"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "50%",
+                        "topic": "Fact-based",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U3-2024-Q4",
+                        "question": "Author's attitude toward privatization:",
+                        "options": [
+                            "Strongly supportive",
+                            "Critical",
+                            "Balanced/cautious",
+                            "Indifferent"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Balanced/cautious",
+                        "topic": "Tone",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U3-2024-Q5",
+                        "question": "Which inference is best supported?",
+                        "options": [
+                            "Higher education is perfect",
+                            "Quality needs improvement",
+                            "No funding issues",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Quality needs improvement",
+                        "topic": "Inference",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025 - Passage: Sustainable Development",
+                "questions": [
+                    {
+                        "q_id": "P1-U3-2025-Q1",
+                        "question": "The main focus is:",
+                        "options": [
+                            "Economic growth only",
+                            "Balanced development",
+                            "Industrialization",
+                            "Urbanization"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Balanced development",
+                        "topic": "Main theme",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U3-2025-Q2",
+                        "question": "SDGs were adopted in:",
+                        "options": [
+                            "2000",
+                            "2010",
+                            "2015",
+                            "2020"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "2015",
+                        "topic": "Fact-based",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U3-2025-Q3",
+                        "question": "Sustainable development requires:",
+                        "options": [
+                            "Only economic growth",
+                            "Environmental protection + social equity",
+                            "Only technology",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Environmental protection + social equity",
+                        "topic": "Inference",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U3-2025-Q4",
+                        "question": "'Intergenerational equity' means:",
+                        "options": [
+                            "Only current generation matters",
+                            "Fairness between generations",
+                            "Only future matters",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Fairness between generations",
+                        "topic": "Vocabulary",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U3-2025-Q5",
+                        "question": "The tone is:",
+                        "options": [
+                            "Pessimistic",
+                            "Optimistic but realistic",
+                            "Highly critical",
+                            "Neutral"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Optimistic but realistic",
+                        "topic": "Tone",
+                        "difficulty": "Medium"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 4,
+        "unit_name": "Communication",
+        "description": "Communication models (Shannon-Weaver, SMCR), barriers, classroom communication, verbal/non-verbal, effective communication",
+        "priority": "MEDIUM",
+        "avg_questions": "4-5",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P1-U4-2021-Q1",
+                        "question": "The basic elements of communication are:",
+                        "options": [
+                            "Sender only",
+                            "Sender, message, channel, receiver, feedback, noise",
+                            "Message only",
+                            "Receiver only"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Sender, message, channel, receiver, feedback, noise",
+                        "topic": "Communication elements",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2021-Q2",
+                        "question": "Classroom communication is primarily:",
+                        "options": [
+                            "One-way",
+                            "Two-way",
+                            "No communication",
+                            "Mass communication"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Two-way",
+                        "topic": "Classroom communication",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2021-Q3",
+                        "question": "Semantic barrier is related to:",
+                        "options": [
+                            "Physical distance",
+                            "Language and meaning",
+                            "Emotions",
+                            "Organization"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Language and meaning",
+                        "topic": "Barriers",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2021-Q4",
+                        "question": "Non-verbal communication includes:",
+                        "options": [
+                            "Speaking",
+                            "Body language, gestures, facial expressions",
+                            "Writing",
+                            "Reading"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Body language, gestures, facial expressions",
+                        "topic": "Non-verbal communication",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2021-Q5",
+                        "question": "Feedback is important because:",
+                        "options": [
+                            "It wastes time",
+                            "It confirms message understanding",
+                            "It is unnecessary",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "It confirms message understanding",
+                        "topic": "Feedback",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P1-U4-2022-Q1",
+                        "question": "Shannon-Weaver model includes:",
+                        "options": [
+                            "Only sender",
+                            "Sender, encoder, channel, decoder, receiver, noise",
+                            "Only receiver",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Sender, encoder, channel, decoder, receiver, noise",
+                        "topic": "Communication models",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2022-Q2",
+                        "question": "Psychological barriers include:",
+                        "options": [
+                            "Bad microphone",
+                            "Preconceptions and emotions",
+                            "Distance",
+                            "Time"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Preconceptions and emotions",
+                        "topic": "Barriers",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2022-Q3",
+                        "question": "Effective communication in teaching requires:",
+                        "options": [
+                            "Only subject knowledge",
+                            "Clarity, feedback, appropriate language",
+                            "Loud voice only",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Clarity, feedback, appropriate language",
+                        "topic": "Effective communication",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2022-Q4",
+                        "question": "Mass communication is characterized by:",
+                        "options": [
+                            "Small audience",
+                            "Large, heterogeneous audience",
+                            "Personal",
+                            "Interactive only"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Large, heterogeneous audience",
+                        "topic": "Mass communication",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2022-Q5",
+                        "question": "Berlo's SMCR model stands for:",
+                        "options": [
+                            "Source, Message, Channel, Receiver",
+                            "Sender, Message, Communication, Receiver",
+                            "None",
+                            "All"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Source, Message, Channel, Receiver",
+                        "topic": "Communication models",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "March 2023",
+                "questions": [
+                    {
+                        "q_id": "P1-U4-2023-Q1",
+                        "question": "Which is NOT a barrier to effective classroom communication?",
+                        "options": [
+                            "Language difference",
+                            "Teacher's clarity",
+                            "Noise",
+                            "Student's preconceptions"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Teacher's clarity",
+                        "topic": "Barriers",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2023-Q2",
+                        "question": "Formal communication channels in institutions:",
+                        "options": [
+                            "Gossip",
+                            "Official memos, meetings, reports",
+                            "Rumors",
+                            "Casual talks"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Official memos, meetings, reports",
+                        "topic": "Formal communication",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2023-Q3",
+                        "question": "Role of non-verbal cues in classroom:",
+                        "options": [
+                            "Irrelevant",
+                            "Reinforces verbal message",
+                            "Distracts",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Reinforces verbal message",
+                        "topic": "Non-verbal",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2023-Q4",
+                        "question": "One-way communication is also called:",
+                        "options": [
+                            "Interactive",
+                            "Linear",
+                            "Circular",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Linear",
+                        "topic": "Communication types",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2023-Q5",
+                        "question": "In digital classrooms, barriers include:",
+                        "options": [
+                            "Technical issues",
+                            "Only A",
+                            "Lack of physical presence",
+                            "Both A and C"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "Both A and C",
+                        "topic": "Digital communication",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P1-U4-2024-Q1",
+                        "question": "Grapevine communication is:",
+                        "options": [
+                            "Formal",
+                            "Informal",
+                            "Official",
+                            "Written"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Informal",
+                        "topic": "Informal communication",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2024-Q2",
+                        "question": "Active listening means:",
+                        "options": [
+                            "Hearing only",
+                            "Understanding, interpreting, and responding",
+                            "Ignoring",
+                            "Talking"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Understanding, interpreting, and responding",
+                        "topic": "Listening",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2024-Q3",
+                        "question": "Which factor does NOT affect classroom communication?",
+                        "options": [
+                            "Seating arrangement",
+                            "Teacher's attire",
+                            "Subject content",
+                            "Class size"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Teacher's attire",
+                        "topic": "Classroom factors",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2024-Q4",
+                        "question": "Encoding in communication means:",
+                        "options": [
+                            "Decoding message",
+                            "Converting idea into message",
+                            "Receiving message",
+                            "Ignoring"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Converting idea into message",
+                        "topic": "Encoding",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2024-Q5",
+                        "question": "Horizontal communication occurs between:",
+                        "options": [
+                            "Boss and employee",
+                            "Peers at same level",
+                            "Teacher and student",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Peers at same level",
+                        "topic": "Communication directions",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P1-U4-2025-Q1",
+                        "question": "MOST important for effective teacher communication?",
+                        "options": [
+                            "Loud voice",
+                            "Empathy and clarity",
+                            "Fast speaking",
+                            "Using jargon"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Empathy and clarity",
+                        "topic": "Effective teaching communication",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2025-Q2",
+                        "question": "Noise in communication can be:",
+                        "options": [
+                            "Physical only",
+                            "Psychological only",
+                            "Both physical and psychological",
+                            "None"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Both physical and psychological",
+                        "topic": "Noise",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2025-Q3",
+                        "question": "Virtual classroom challenges include:",
+                        "options": [
+                            "Only technical",
+                            "Lack of non-verbal cues, engagement issues",
+                            "Only time zone",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Lack of non-verbal cues, engagement issues",
+                        "topic": "Virtual communication",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2025-Q4",
+                        "question": "The feedback loop makes communication:",
+                        "options": [
+                            "One-way",
+                            "Two-way and interactive",
+                            "Unidirectional",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Two-way and interactive",
+                        "topic": "Feedback",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U4-2025-Q5",
+                        "question": "Meta-communication refers to:",
+                        "options": [
+                            "Communication about communication",
+                            "No communication",
+                            "Mass communication",
+                            "None"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Communication about communication",
+                        "topic": "Meta-communication",
+                        "difficulty": "Medium"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 5,
+        "unit_name": "Mathematical Reasoning & Aptitude",
+        "description": "Number series, percentages, ratios, profit-loss, SI/CI, averages, time-distance-work, coding-decoding, odd one out",
+        "priority": "MEDIUM",
+        "avg_questions": "3-4",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P1-U5-2021-Q1",
+                        "question": "Find the next number: 2, 6, 12, 20, 30, ?",
+                        "options": [
+                            "38",
+                            "42",
+                            "44",
+                            "46"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "42 (Pattern: n(n+1))",
+                        "topic": "Number series",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U5-2021-Q2",
+                        "question": "If 20% of a number is 40, then the number is:",
+                        "options": [
+                            "100",
+                            "200",
+                            "400",
+                            "800"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "200",
+                        "topic": "Percentages",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U5-2021-Q3",
+                        "question": "The ratio of boys to girls is 3:5. If there are 24 boys, how many girls?",
+                        "options": [
+                            "30",
+                            "35",
+                            "40",
+                            "45"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "40",
+                        "topic": "Ratios",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U5-2021-Q4",
+                        "question": "A train travels 300 km in 5 hours. Its speed is:",
+                        "options": [
+                            "50 km/h",
+                            "60 km/h",
+                            "70 km/h",
+                            "80 km/h"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "60 km/h",
+                        "topic": "Time & distance",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U5-2021-Q5",
+                        "question": "If A:B = 2:3 and B:C = 4:5, then A:C = ?",
+                        "options": [
+                            "2:5",
+                            "8:15",
+                            "6:20",
+                            "3:4"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "8:15",
+                        "topic": "Compound ratios",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P1-U5-2022-Q1",
+                        "question": "Find the missing number: 1, 1, 2, 3, 5, 8, ?",
+                        "options": [
+                            "10",
+                            "11",
+                            "13",
+                            "15"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "13 (Fibonacci series)",
+                        "topic": "Number series",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U5-2022-Q2",
+                        "question": "A shopkeeper marks goods 20% above cost price and gives 10% discount. Profit % is:",
+                        "options": [
+                            "8%",
+                            "10%",
+                            "12%",
+                            "15%"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "8%",
+                        "topic": "Profit & loss",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U5-2022-Q3",
+                        "question": "Average of first 10 natural numbers:",
+                        "options": [
+                            "5",
+                            "5.5",
+                            "6",
+                            "6.5"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "5.5",
+                        "topic": "Averages",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U5-2022-Q4",
+                        "question": "If 15 men can do a work in 20 days, 25 men will do it in:",
+                        "options": [
+                            "10 days",
+                            "12 days",
+                            "15 days",
+                            "18 days"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "12 days",
+                        "topic": "Work & time",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U5-2022-Q5",
+                        "question": "Simple interest on Rs. 5000 at 8% for 3 years:",
+                        "options": [
+                            "Rs. 1000",
+                            "Rs. 1200",
+                            "Rs. 1500",
+                            "Rs. 2000"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Rs. 1200",
+                        "topic": "Simple interest",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "March 2023",
+                "questions": [
+                    {
+                        "q_id": "P1-U5-2023-Q1",
+                        "question": "Next term: 2, 5, 10, 17, 26, ?",
+                        "options": [
+                            "35",
+                            "37",
+                            "40",
+                            "42"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "37 (Pattern: n^2+1)",
+                        "topic": "Number series",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U5-2023-Q2",
+                        "question": "25% of 25% of a number is 16. The number is:",
+                        "options": [
+                            "200",
+                            "256",
+                            "300",
+                            "400"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "256",
+                        "topic": "Percentages",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U5-2023-Q3",
+                        "question": "Average of 5 numbers is 20. If one number is excluded, average becomes 18. Excluded number is:",
+                        "options": [
+                            "25",
+                            "28",
+                            "30",
+                            "32"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "28",
+                        "topic": "Averages",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U5-2023-Q4",
+                        "question": "A man walks at 4 km/h and misses train by 10 min. At 6 km/h, he reaches 5 min early. Distance is:",
+                        "options": [
+                            "2 km",
+                            "3 km",
+                            "4 km",
+                            "5 km"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "3 km",
+                        "topic": "Time & distance",
+                        "difficulty": "Hard"
+                    },
+                    {
+                        "q_id": "P1-U5-2023-Q5",
+                        "question": "If 3x = 4y, then x:y = ?",
+                        "options": [
+                            "3:4",
+                            "4:3",
+                            "3:7",
+                            "4:7"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "4:3",
+                        "topic": "Ratios",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P1-U5-2024-Q1",
+                        "question": "Find the odd one out: 2, 3, 5, 9, 11",
+                        "options": [
+                            "2",
+                            "3",
+                            "9",
+                            "11"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "9 (All others are prime)",
+                        "topic": "Odd one out",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U5-2024-Q2",
+                        "question": "A sum doubles in 5 years at SI. Rate of interest is:",
+                        "options": [
+                            "10%",
+                            "15%",
+                            "20%",
+                            "25%"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "20%",
+                        "topic": "Simple interest",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U5-2024-Q3",
+                        "question": "If A is 20% more than B, then B is less than A by:",
+                        "options": [
+                            "16.67%",
+                            "20%",
+                            "25%",
+                            "30%"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "16.67%",
+                        "topic": "Percentage comparison",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U5-2024-Q4",
+                        "question": "The average of 11, 13, 15, 17, 19 is:",
+                        "options": [
+                            "14",
+                            "15",
+                            "16",
+                            "17"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "15",
+                        "topic": "Averages",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U5-2024-Q5",
+                        "question": "Decode: If TEACHER is written as VGCEJGT, how is STUDENT written?",
+                        "options": [
+                            "UVWFGPV",
+                            "UVWFGPV",
+                            "UVWFGPV",
+                            "UVWFGPV"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "UVWFGPV (+2 pattern)",
+                        "topic": "Coding-decoding",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P1-U5-2025-Q1",
+                        "question": "Next number: 1, 4, 9, 16, 25, ?",
+                        "options": [
+                            "30",
+                            "36",
+                            "42",
+                            "49"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "36 (Perfect squares)",
+                        "topic": "Number series",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U5-2025-Q2",
+                        "question": "40% of a number added to 60% of same number gives 200. The number is:",
+                        "options": [
+                            "100",
+                            "150",
+                            "200",
+                            "250"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "200",
+                        "topic": "Percentages",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U5-2025-Q3",
+                        "question": "If 8 men can complete work in 12 days, 6 men will complete in:",
+                        "options": [
+                            "14 days",
+                            "16 days",
+                            "18 days",
+                            "20 days"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "16 days",
+                        "topic": "Work & time",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U5-2025-Q4",
+                        "question": "The ratio of ages of A and B is 3:5. After 10 years, ratio becomes 5:7. Present age of A:",
+                        "options": [
+                            "10",
+                            "12",
+                            "15",
+                            "20"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "15",
+                        "topic": "Age problems",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U5-2025-Q5",
+                        "question": "A student scored 45% marks and got 30 marks less than pass mark (60%). Maximum marks:",
+                        "options": [
+                            "100",
+                            "150",
+                            "200",
+                            "250"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "200",
+                        "topic": "Percentage application",
+                        "difficulty": "Medium"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 6,
+        "unit_name": "Logical Reasoning",
+        "description": "Syllogisms, Venn diagrams, analogies, fallacies (formal & informal), arguments, Indian Logic (Nyaya), blood relations, coding",
+        "priority": "HIGH",
+        "avg_questions": "5-6",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P1-U6-2021-Q1",
+                        "question": "All dogs are animals. All animals are mammals. Therefore:",
+                        "options": [
+                            "All mammals are dogs",
+                            "All dogs are mammals",
+                            "No dogs are mammals",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "All dogs are mammals",
+                        "topic": "Syllogism",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U6-2021-Q2",
+                        "question": "If all A are B, and some B are C, then:",
+                        "options": [
+                            "All A are C",
+                            "Some A may be C",
+                            "No A is C",
+                            "All C are A"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Some A may be C",
+                        "topic": "Syllogism",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U6-2021-Q3",
+                        "question": "Which fallacy attacks the person rather than the issue?",
+                        "options": [
+                            "Straw man",
+                            "Ad hominem",
+                            "False cause",
+                            "Slippery slope"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Ad hominem",
+                        "topic": "Fallacies",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U6-2021-Q4",
+                        "question": "In Nyaya philosophy, Pratyaksha means:",
+                        "options": [
+                            "Inference",
+                            "Perception",
+                            "Comparison",
+                            "Verbal testimony"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Perception",
+                        "topic": "Indian Logic",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U6-2021-Q5",
+                        "question": "If 'All students are hardworking' is true, then 'No student is hardworking' is:",
+                        "options": [
+                            "True",
+                            "False",
+                            "Undetermined",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "False",
+                        "topic": "Logical opposition",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P1-U6-2022-Q1",
+                        "question": "All pens are books. Some books are pencils. Therefore:",
+                        "options": [
+                            "All pens are pencils",
+                            "Some pens may be pencils",
+                            "No pen is pencil",
+                            "All pencils are pens"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Some pens may be pencils",
+                        "topic": "Syllogism",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U6-2022-Q2",
+                        "question": "Venn diagram for: All teachers are scholars, some scholars are poets:",
+                        "options": [
+                            "Two separate circles",
+                            "One circle inside another with overlap",
+                            "Three separate circles",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "One circle inside another with overlap",
+                        "topic": "Venn diagrams",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U6-2022-Q3",
+                        "question": "'Every cloud has a silver lining' is an example of:",
+                        "options": [
+                            "Deductive reasoning",
+                            "Inductive reasoning",
+                            "Abductive reasoning",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Inductive reasoning",
+                        "topic": "Reasoning types",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U6-2022-Q4",
+                        "question": "Which is NOT a valid argument form?",
+                        "options": [
+                            "Modus ponens",
+                            "Modus tollens",
+                            "Affirming the consequent",
+                            "Denying the antecedent"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Affirming the consequent",
+                        "topic": "Valid arguments",
+                        "difficulty": "Hard"
+                    },
+                    {
+                        "q_id": "P1-U6-2022-Q5",
+                        "question": "Anumana in Indian logic refers to:",
+                        "options": [
+                            "Perception",
+                            "Inference",
+                            "Comparison",
+                            "Testimony"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Inference",
+                        "topic": "Nyaya philosophy",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "March 2023",
+                "questions": [
+                    {
+                        "q_id": "P1-U6-2023-Q1",
+                        "question": "No A is B. All B is C. Therefore:",
+                        "options": [
+                            "No A is C",
+                            "Some A is not C",
+                            "All A is C",
+                            "No conclusion"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "No conclusion",
+                        "topic": "Syllogism",
+                        "difficulty": "Hard"
+                    },
+                    {
+                        "q_id": "P1-U6-2023-Q2",
+                        "question": "If coding is LETTER = 12-5-20-20-5-18, then WORD = ?",
+                        "options": [
+                            "23-15-18-4",
+                            "23-15-18-4",
+                            "23-15-18-4",
+                            "23-15-18-4"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "23-15-18-4 (Alphabet position)",
+                        "topic": "Coding",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U6-2023-Q3",
+                        "question": "'Post hoc ergo propter hoc' is the fallacy of:",
+                        "options": [
+                            "False cause",
+                            "Hasty generalization",
+                            "Appeal to authority",
+                            "None"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "False cause",
+                        "topic": "Fallacies",
+                        "difficulty": "Hard"
+                    },
+                    {
+                        "q_id": "P1-U6-2023-Q4",
+                        "question": "Deductive reasoning goes from:",
+                        "options": [
+                            "Specific to general",
+                            "General to specific",
+                            "Specific to specific",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "General to specific",
+                        "topic": "Deductive reasoning",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U6-2023-Q5",
+                        "question": "Panchavayava in Nyaya refers to:",
+                        "options": [
+                            "Five senses",
+                            "Five-membered syllogism",
+                            "Five elements",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Five-membered syllogism",
+                        "topic": "Indian Logic",
+                        "difficulty": "Hard"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P1-U6-2024-Q1",
+                        "question": "All roses are flowers. Some flowers are red. Therefore:",
+                        "options": [
+                            "All roses are red",
+                            "Some roses may be red",
+                            "No rose is red",
+                            "All red things are roses"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Some roses may be red",
+                        "topic": "Syllogism",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U6-2024-Q2",
+                        "question": "Which is an example of analogical reasoning?",
+                        "options": [
+                            "All men are mortal, Socrates is mortal",
+                            "Earth has life, Mars is similar, so Mars may have life",
+                            "2+2=4",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Earth has life, Mars is similar, so Mars may have life",
+                        "topic": "Analogies",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U6-2024-Q3",
+                        "question": "The fallacy of 'begging the question' is also called:",
+                        "options": [
+                            "Circular reasoning",
+                            "False dichotomy",
+                            "Red herring",
+                            "None"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Circular reasoning",
+                        "topic": "Fallacies",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U6-2024-Q4",
+                        "question": "If A > B, B > C, then:",
+                        "options": [
+                            "A > C",
+                            "A < C",
+                            "A = C",
+                            "None"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "A > C",
+                        "topic": "Relations",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U6-2024-Q5",
+                        "question": "Shabda pramana means knowledge through:",
+                        "options": [
+                            "Perception",
+                            "Verbal testimony",
+                            "Inference",
+                            "Comparison"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Verbal testimony",
+                        "topic": "Pramanas",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P1-U6-2025-Q1",
+                        "question": "Some A are B. All B are C. Therefore:",
+                        "options": [
+                            "All A are C",
+                            "Some A are C",
+                            "No A is C",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Some A are C",
+                        "topic": "Syllogism",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U6-2025-Q2",
+                        "question": "'All birds can fly. Penguin is a bird. Therefore penguin can fly.' This commits:",
+                        "options": [
+                            "Valid argument",
+                            "False premise",
+                            "No fallacy",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "False premise",
+                        "topic": "Argument analysis",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U6-2025-Q3",
+                        "question": "If A is father of B, B is brother of C, C is daughter of D, then A is D's:",
+                        "options": [
+                            "Brother",
+                            "Husband",
+                            "Father",
+                            "Son"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Husband",
+                        "topic": "Blood relations",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U6-2025-Q4",
+                        "question": "Which is a formal fallacy?",
+                        "options": [
+                            "Appeal to emotion",
+                            "Denying the antecedent",
+                            "Ad hominem",
+                            "Appeal to authority"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Denying the antecedent",
+                        "topic": "Formal fallacies",
+                        "difficulty": "Hard"
+                    },
+                    {
+                        "q_id": "P1-U6-2025-Q5",
+                        "question": "Upamana pramana is knowledge by:",
+                        "options": [
+                            "Perception",
+                            "Comparison",
+                            "Inference",
+                            "Testimony"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Comparison",
+                        "topic": "Pramanas",
+                        "difficulty": "Medium"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 7,
+        "unit_name": "Data Interpretation",
+        "description": "Bar charts, pie charts, line graphs, tables - percentage, ratio, average, growth rate calculations",
+        "priority": "HIGH",
+        "avg_questions": "5",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P1-U7-2021-Q1",
+                        "question": "[Bar Chart: Student enrollment] If total students = 5000, and Science has 25%, number of Science students:",
+                        "options": [
+                            "1000",
+                            "1250",
+                            "1500",
+                            "2000"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "1250",
+                        "topic": "Bar chart",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U7-2021-Q2",
+                        "question": "[Table: Company profits] If profit increased from 200 to 250 crores, % increase is:",
+                        "options": [
+                            "20%",
+                            "25%",
+                            "30%",
+                            "50%"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "25%",
+                        "topic": "Table",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U7-2021-Q3",
+                        "question": "[Pie Chart: Budget] If Education sector is 72 degrees, its share is:",
+                        "options": [
+                            "15%",
+                            "20%",
+                            "25%",
+                            "30%"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "20%",
+                        "topic": "Pie chart",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U7-2021-Q4",
+                        "question": "[Line Graph: Temperature] The highest temperature was recorded in:",
+                        "options": [
+                            "January",
+                            "May",
+                            "July",
+                            "December"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "July",
+                        "topic": "Line graph",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U7-2021-Q5",
+                        "question": "[Table: Sales] Average monthly sales for 6 months (100,120,80,140,160,90):",
+                        "options": [
+                            "110",
+                            "115",
+                            "120",
+                            "125"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "115",
+                        "topic": "Average",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P1-U7-2022-Q1",
+                        "question": "[Bar Chart: Population] City A has 40 lakh, City B has 60 lakh. Ratio A:B = ?",
+                        "options": [
+                            "2:3",
+                            "3:2",
+                            "2:5",
+                            "3:5"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "2:3",
+                        "topic": "Bar chart",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U7-2022-Q2",
+                        "question": "[Pie Chart: Expenses] If rent is 30% and food is 25% of Rs. 50,000, difference is:",
+                        "options": [
+                            "Rs. 2500",
+                            "Rs. 3000",
+                            "Rs. 3500",
+                            "Rs. 4000"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Rs. 2500",
+                        "topic": "Pie chart",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U7-2022-Q3",
+                        "question": "[Table: Marks] If A scored 75/100, B scored 60/80, who scored higher percentage?",
+                        "options": [
+                            "A",
+                            "B",
+                            "Equal",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "B (75% vs 75% - equal)",
+                        "topic": "Table",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U7-2022-Q4",
+                        "question": "[Line Graph: Revenue] Revenue declined from 2019 to 2020 by:",
+                        "options": [
+                            "10%",
+                            "20%",
+                            "25%",
+                            "30%"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "20%",
+                        "topic": "Line graph",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U7-2022-Q5",
+                        "question": "[Bar Chart: Production] If 2021 production is 20% more than 2020 (500 units), 2021 = ?",
+                        "options": [
+                            "550",
+                            "600",
+                            "650",
+                            "700"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "600",
+                        "topic": "Bar chart",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "March 2023",
+                "questions": [
+                    {
+                        "q_id": "P1-U7-2023-Q1",
+                        "question": "[Table: Student performance] If 40% of 250 students passed, failed students = ?",
+                        "options": [
+                            "100",
+                            "125",
+                            "150",
+                            "175"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "150",
+                        "topic": "Table",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U7-2023-Q2",
+                        "question": "[Pie Chart: Market share] If company X has 45 degrees, its share = ?",
+                        "options": [
+                            "10%",
+                            "12.5%",
+                            "15%",
+                            "20%"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "12.5%",
+                        "topic": "Pie chart",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U7-2023-Q3",
+                        "question": "[Bar Chart: Rainfall] Average rainfall for 5 months (100,80,120,60,90) mm:",
+                        "options": [
+                            "80",
+                            "85",
+                            "90",
+                            "95"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "90",
+                        "topic": "Average",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U7-2023-Q4",
+                        "question": "[Line Graph: Stock prices] If price rose from 100 to 125, % increase:",
+                        "options": [
+                            "20%",
+                            "25%",
+                            "30%",
+                            "35%"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "25%",
+                        "topic": "Line graph",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U7-2023-Q5",
+                        "question": "[Table: Employee data] Male:Female ratio is 3:2 in 500 employees. Females = ?",
+                        "options": [
+                            "150",
+                            "200",
+                            "250",
+                            "300"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "200",
+                        "topic": "Ratio",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P1-U7-2024-Q1",
+                        "question": "[Bar Chart: Export data] If India's export is 800 crore and China's is 1200 crore, ratio is:",
+                        "options": [
+                            "2:3",
+                            "3:2",
+                            "1:2",
+                            "2:1"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "2:3",
+                        "topic": "Bar chart",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U7-2024-Q2",
+                        "question": "[Pie Chart: Budget allocation] If Defence is 15% of Rs. 40 lakh crore, amount = ?",
+                        "options": [
+                            "4 lakh crore",
+                            "5 lakh crore",
+                            "6 lakh crore",
+                            "8 lakh crore"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "6 lakh crore",
+                        "topic": "Pie chart",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U7-2024-Q3",
+                        "question": "[Table: Temperature data] The difference between max (42C) and min (18C):",
+                        "options": [
+                            "20C",
+                            "22C",
+                            "24C",
+                            "26C"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "24C",
+                        "topic": "Table",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U7-2024-Q4",
+                        "question": "[Line Graph: Sales trend] If Q1 sales = 200, Q2 = 250, Q3 = 300, growth Q2 to Q3:",
+                        "options": [
+                            "15%",
+                            "20%",
+                            "25%",
+                            "30%"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "20%",
+                        "topic": "Line graph",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U7-2024-Q5",
+                        "question": "[Bar Chart: Literacy rates] If State A = 75%, State B = 60%, difference in 1000 population:",
+                        "options": [
+                            "100",
+                            "150",
+                            "200",
+                            "250"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "150",
+                        "topic": "Bar chart",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P1-U7-2025-Q1",
+                        "question": "[Table: COVID data] If active cases dropped from 50,000 to 35,000, % decrease:",
+                        "options": [
+                            "25%",
+                            "30%",
+                            "35%",
+                            "40%"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "30%",
+                        "topic": "Table",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U7-2025-Q2",
+                        "question": "[Pie Chart: Energy sources] If solar is 60 degrees, coal is 120 degrees, ratio solar:coal:",
+                        "options": [
+                            "1:2",
+                            "1:3",
+                            "2:3",
+                            "1:4"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "1:2",
+                        "topic": "Pie chart",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U7-2025-Q3",
+                        "question": "[Bar Chart: GDP growth] Average growth for 4 years (5%, 6%, 4%, 7%):",
+                        "options": [
+                            "5%",
+                            "5.5%",
+                            "6%",
+                            "6.5%"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "5.5%",
+                        "topic": "Average",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U7-2025-Q4",
+                        "question": "[Line Graph: Internet users] Users grew from 500M to 750M in 2 years, annual growth approx:",
+                        "options": [
+                            "15%",
+                            "20%",
+                            "22.5%",
+                            "25%"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "22.5%",
+                        "topic": "Line graph",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U7-2025-Q5",
+                        "question": "[Table: Exam results] If 65% of 800 students passed, how many failed?",
+                        "options": [
+                            "280",
+                            "300",
+                            "320",
+                            "350"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "280",
+                        "topic": "Table",
+                        "difficulty": "Easy"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 8,
+        "unit_name": "Information & Communication Technology",
+        "description": "SWAYAM, MOOCs, NPTEL, e-PG Pathshala, DIKSHA, digital initiatives, basic computer terminology, cloud computing, cybersecurity",
+        "priority": "MEDIUM",
+        "avg_questions": "4-5",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P1-U8-2021-Q1",
+                        "question": "SWAYAM is coordinated by:",
+                        "options": [
+                            "UGC only",
+                            "NPTEL, UGC, CEC, NCERT",
+                            "IITs only",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "NPTEL, UGC, CEC, NCERT",
+                        "topic": "SWAYAM",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2021-Q2",
+                        "question": "e-PG Pathshala is for:",
+                        "options": [
+                            "School education",
+                            "Postgraduate e-content",
+                            "Research",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Postgraduate e-content",
+                        "topic": "e-PG Pathshala",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2021-Q3",
+                        "question": "HTTP stands for:",
+                        "options": [
+                            "Hyper Text Transfer Protocol",
+                            "High Text Transfer Protocol",
+                            "Hyper Transfer Text Protocol",
+                            "None"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Hyper Text Transfer Protocol",
+                        "topic": "Internet protocols",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2021-Q4",
+                        "question": "LAN stands for:",
+                        "options": [
+                            "Large Area Network",
+                            "Local Area Network",
+                            "Long Area Network",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Local Area Network",
+                        "topic": "Networking",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2021-Q5",
+                        "question": "DigiLocker is used for:",
+                        "options": [
+                            "Social media",
+                            "Storing digital documents",
+                            "Gaming",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Storing digital documents",
+                        "topic": "Digital initiatives",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P1-U8-2022-Q1",
+                        "question": "National Digital Library is maintained by:",
+                        "options": [
+                            "UGC",
+                            "INFLIBNET",
+                            "NPTEL",
+                            "IIT"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "INFLIBNET",
+                        "topic": "Digital library",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2022-Q2",
+                        "question": "SWAYAM Prabha provides:",
+                        "options": [
+                            "Online courses",
+                            "32 DTH educational channels",
+                            "Radio programs",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "32 DTH educational channels",
+                        "topic": "SWAYAM Prabha",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2022-Q3",
+                        "question": "SMTP is used for:",
+                        "options": [
+                            "Web browsing",
+                            "Email sending",
+                            "File transfer",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Email sending",
+                        "topic": "Protocols",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2022-Q4",
+                        "question": "Cloud computing provides:",
+                        "options": [
+                            "Only storage",
+                            "On-demand computing resources",
+                            "Only networking",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "On-demand computing resources",
+                        "topic": "Cloud computing",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2022-Q5",
+                        "question": "DIKSHA platform is for:",
+                        "options": [
+                            "Higher education",
+                            "School education",
+                            "Research",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "School education",
+                        "topic": "DIKSHA",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "March 2023",
+                "questions": [
+                    {
+                        "q_id": "P1-U8-2023-Q1",
+                        "question": "Academic Bank of Credits (ABC) is related to:",
+                        "options": [
+                            "Banking",
+                            "Credit transfer in education",
+                            "Loans",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Credit transfer in education",
+                        "topic": "ABC",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2023-Q2",
+                        "question": "FTP stands for:",
+                        "options": [
+                            "Fast Transfer Protocol",
+                            "File Transfer Protocol",
+                            "File Transmission Protocol",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "File Transfer Protocol",
+                        "topic": "Protocols",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2023-Q3",
+                        "question": "Which is NOT a type of cloud service?",
+                        "options": [
+                            "SaaS",
+                            "PaaS",
+                            "IaaS",
+                            "TaaS"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "TaaS",
+                        "topic": "Cloud services",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2023-Q4",
+                        "question": "IPv4 address has how many bits?",
+                        "options": [
+                            "16",
+                            "32",
+                            "64",
+                            "128"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "32",
+                        "topic": "IP addressing",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2023-Q5",
+                        "question": "National Academic Depository is for:",
+                        "options": [
+                            "Storing academic records",
+                            "Research",
+                            "Teaching",
+                            "None"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Storing academic records",
+                        "topic": "Digital initiatives",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P1-U8-2024-Q1",
+                        "question": "Which agency manages NPTEL?",
+                        "options": [
+                            "UGC",
+                            "IITs and IISc",
+                            "AICTE",
+                            "NCTE"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "IITs and IISc",
+                        "topic": "NPTEL",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2024-Q2",
+                        "question": "ASCII stands for:",
+                        "options": [
+                            "American Standard Code for Information Interchange",
+                            "Asian Standard Code",
+                            "None",
+                            "All"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "American Standard Code for Information Interchange",
+                        "topic": "Coding standards",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2024-Q3",
+                        "question": "A firewall is used for:",
+                        "options": [
+                            "Speed up internet",
+                            "Network security",
+                            "Increase storage",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Network security",
+                        "topic": "Cybersecurity",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2024-Q4",
+                        "question": "URL stands for:",
+                        "options": [
+                            "Uniform Resource Locator",
+                            "Universal Resource Link",
+                            "Uniform Resource Link",
+                            "None"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Uniform Resource Locator",
+                        "topic": "Web terminology",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2024-Q5",
+                        "question": "Which is an example of PaaS?",
+                        "options": [
+                            "Google Drive",
+                            "Google App Engine",
+                            "Amazon S3",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Google App Engine",
+                        "topic": "Cloud services",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P1-U8-2025-Q1",
+                        "question": "The 4 Quadrants of SWAYAM include all EXCEPT:",
+                        "options": [
+                            "Video lectures",
+                            "Self-assessment",
+                            "Physical textbooks",
+                            "Discussion forum"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Physical textbooks",
+                        "topic": "SWAYAM",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2025-Q2",
+                        "question": "IPv6 address has how many bits?",
+                        "options": [
+                            "32",
+                            "64",
+                            "128",
+                            "256"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "128",
+                        "topic": "IP addressing",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2025-Q3",
+                        "question": "Which is an example of SaaS?",
+                        "options": [
+                            "Windows OS",
+                            "Google Docs",
+                            "VMware",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Google Docs",
+                        "topic": "Cloud services",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2025-Q4",
+                        "question": "INFLIBNET is:",
+                        "options": [
+                            "A library in Delhi",
+                            "Information and Library Network Centre",
+                            "A publisher",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Information and Library Network Centre",
+                        "topic": "INFLIBNET",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U8-2025-Q5",
+                        "question": "The main purpose of e-Governance is:",
+                        "options": [
+                            "Increase bureaucracy",
+                            "Improve delivery of government services",
+                            "Reduce jobs",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Improve delivery of government services",
+                        "topic": "e-Governance",
+                        "difficulty": "Easy"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 9,
+        "unit_name": "People, Development & Environment",
+        "description": "SDGs, environmental agreements, pollution, climate change, renewable energy, biodiversity, sustainable development",
+        "priority": "MEDIUM",
+        "avg_questions": "4-5",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P1-U9-2021-Q1",
+                        "question": "How many Sustainable Development Goals (SDGs) are there?",
+                        "options": [
+                            "15",
+                            "16",
+                            "17",
+                            "18"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "17",
+                        "topic": "SDGs",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2021-Q2",
+                        "question": "The Paris Agreement (2015) is related to:",
+                        "options": [
+                            "Trade",
+                            "Climate change",
+                            "Education",
+                            "Health"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Climate change",
+                        "topic": "Environmental agreements",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2021-Q3",
+                        "question": "Which gas is primarily responsible for global warming?",
+                        "options": [
+                            "Oxygen",
+                            "Nitrogen",
+                            "Carbon dioxide",
+                            "Argon"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Carbon dioxide",
+                        "topic": "Climate change",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2021-Q4",
+                        "question": "The Montreal Protocol (1987) protects:",
+                        "options": [
+                            "Forests",
+                            "Ozone layer",
+                            "Marine life",
+                            "Wildlife"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Ozone layer",
+                        "topic": "Environmental agreements",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2021-Q5",
+                        "question": "Biomagnification refers to:",
+                        "options": [
+                            "Increase in biomass",
+                            "Accumulation of toxins in food chain",
+                            "Plant growth",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Accumulation of toxins in food chain",
+                        "topic": "Pollution",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P1-U9-2022-Q1",
+                        "question": "SDG 4 is related to:",
+                        "options": [
+                            "Health",
+                            "Quality Education",
+                            "Gender Equality",
+                            "Clean Water"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Quality Education",
+                        "topic": "SDGs",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2022-Q2",
+                        "question": "The Kyoto Protocol deals with:",
+                        "options": [
+                            "Biodiversity",
+                            "Greenhouse gas reduction",
+                            "Desertification",
+                            "Wetlands"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Greenhouse gas reduction",
+                        "topic": "Environmental agreements",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2022-Q3",
+                        "question": "Which is a renewable energy source?",
+                        "options": [
+                            "Coal",
+                            "Natural gas",
+                            "Solar",
+                            "Petroleum"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Solar",
+                        "topic": "Renewable energy",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2022-Q4",
+                        "question": "BOD stands for:",
+                        "options": [
+                            "Biological Oxygen Demand",
+                            "Basic Oxygen Demand",
+                            "Biochemical Oxygen Demand",
+                            "Both A and C"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "Both A and C",
+                        "topic": "Pollution",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U9-2022-Q5",
+                        "question": "The Chipko Movement was related to:",
+                        "options": [
+                            "Water conservation",
+                            "Forest conservation",
+                            "Animal rights",
+                            "Air pollution"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Forest conservation",
+                        "topic": "Environmental movements",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "March 2023",
+                "questions": [
+                    {
+                        "q_id": "P1-U9-2023-Q1",
+                        "question": "India's Nationally Determined Contributions (NDCs) include target year:",
+                        "options": [
+                            "2025",
+                            "2030",
+                            "2040",
+                            "2050"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "2030",
+                        "topic": "Climate targets",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2023-Q2",
+                        "question": "Which is NOT a greenhouse gas?",
+                        "options": [
+                            "CO2",
+                            "Methane",
+                            "Oxygen",
+                            "Nitrous oxide"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Oxygen",
+                        "topic": "Climate change",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2023-Q3",
+                        "question": "The Convention on Biological Diversity (CBD) was signed in:",
+                        "options": [
+                            "1987",
+                            "1992",
+                            "1997",
+                            "2000"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "1992",
+                        "topic": "Biodiversity",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2023-Q4",
+                        "question": "E-waste refers to:",
+                        "options": [
+                            "Water waste",
+                            "Electronic waste",
+                            "Food waste",
+                            "Plastic waste"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Electronic waste",
+                        "topic": "Pollution",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2023-Q5",
+                        "question": "The main cause of ozone depletion is:",
+                        "options": [
+                            "CO2",
+                            "CFCs",
+                            "SO2",
+                            "NO2"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "CFCs",
+                        "topic": "Pollution",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P1-U9-2024-Q1",
+                        "question": "The National Action Plan on Climate Change has how many missions?",
+                        "options": [
+                            "5",
+                            "6",
+                            "8",
+                            "10"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "8",
+                        "topic": "Climate policy",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2024-Q2",
+                        "question": "Which pollutant causes acid rain?",
+                        "options": [
+                            "CO2",
+                            "SO2 and NOx",
+                            "O2",
+                            "N2"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "SO2 and NOx",
+                        "topic": "Pollution",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2024-Q3",
+                        "question": "The Ramsar Convention is related to:",
+                        "options": [
+                            "Forests",
+                            "Wetlands",
+                            "Mountains",
+                            "Oceans"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Wetlands",
+                        "topic": "Environmental agreements",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2024-Q4",
+                        "question": "Carbon footprint measures:",
+                        "options": [
+                            "Weight of carbon",
+                            "Total greenhouse gas emissions",
+                            "Carbon in soil",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Total greenhouse gas emissions",
+                        "topic": "Climate change",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2024-Q5",
+                        "question": "India's target year for net-zero emissions:",
+                        "options": [
+                            "2030",
+                            "2040",
+                            "2050",
+                            "2070"
+                        ],
+                        "correct_answer": 3,
+                        "correct_answer_text": "2070",
+                        "topic": "Climate targets",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P1-U9-2025-Q1",
+                        "question": "The Stockholm Convention deals with:",
+                        "options": [
+                            "Persistent Organic Pollutants",
+                            "Climate change",
+                            "Biodiversity",
+                            "Water"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "Persistent Organic Pollutants",
+                        "topic": "Environmental agreements",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U9-2025-Q2",
+                        "question": "Which is a biodegradable pollutant?",
+                        "options": [
+                            "Plastic",
+                            "Sewage",
+                            "Glass",
+                            "Metal"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Sewage",
+                        "topic": "Pollution",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2025-Q3",
+                        "question": "The main objective of Earth Summit 1992 was:",
+                        "options": [
+                            "Economic growth",
+                            "Sustainable development",
+                            "Population control",
+                            "Industrialization"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Sustainable development",
+                        "topic": "Environmental agreements",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2025-Q4",
+                        "question": "Thermal pollution affects:",
+                        "options": [
+                            "Air only",
+                            "Water bodies",
+                            "Soil only",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Water bodies",
+                        "topic": "Pollution",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U9-2025-Q5",
+                        "question": "The Green Revolution in India increased production of:",
+                        "options": [
+                            "Pulses",
+                            "Wheat and Rice",
+                            "Oilseeds",
+                            "Cotton"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Wheat and Rice",
+                        "topic": "Agriculture",
+                        "difficulty": "Easy"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "unit_id": 10,
+        "unit_name": "Higher Education System",
+        "description": "NEP 2020, UGC, NAAC, AICTE, NCTE, ancient universities, education commissions, institutional framework",
+        "priority": "MEDIUM",
+        "avg_questions": "4-5",
+        "years": {
+            "2021": {
+                "session": "November 2021",
+                "questions": [
+                    {
+                        "q_id": "P1-U10-2021-Q1",
+                        "question": "NEP 2020 proposes school education structure of:",
+                        "options": [
+                            "10+2",
+                            "5+3+3+4",
+                            "8+4",
+                            "6+3+3"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "5+3+3+4",
+                        "topic": "NEP 2020",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2021-Q2",
+                        "question": "The University Grants Commission (UGC) was established in:",
+                        "options": [
+                            "1948",
+                            "1952",
+                            "1956",
+                            "1960"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "1956",
+                        "topic": "UGC",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2021-Q3",
+                        "question": "NAAC assesses institutions based on how many criteria?",
+                        "options": [
+                            "5",
+                            "6",
+                            "7",
+                            "8"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "7",
+                        "topic": "NAAC",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2021-Q4",
+                        "question": "Takshashila was an ancient:",
+                        "options": [
+                            "Temple",
+                            "University",
+                            "Market",
+                            "Fort"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "University",
+                        "topic": "Ancient universities",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2021-Q5",
+                        "question": "The Radhakrishnan Commission was appointed in:",
+                        "options": [
+                            "1944",
+                            "1948",
+                            "1950",
+                            "1952"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "1948",
+                        "topic": "Education commissions",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2022": {
+                "session": "September 2022",
+                "questions": [
+                    {
+                        "q_id": "P1-U10-2022-Q1",
+                        "question": "NEP 2020 target for Gross Enrollment Ratio (GER) by 2035:",
+                        "options": [
+                            "35%",
+                            "40%",
+                            "50%",
+                            "60%"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "50%",
+                        "topic": "NEP 2020",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2022-Q2",
+                        "question": "Academic Bank of Credits (ABC) allows:",
+                        "options": [
+                            "Only fixed courses",
+                            "Credit transfer and multiple entry-exit",
+                            "No flexibility",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Credit transfer and multiple entry-exit",
+                        "topic": "NEP 2020",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2022-Q3",
+                        "question": "AICTE is the regulatory body for:",
+                        "options": [
+                            "Medical education",
+                            "Technical education",
+                            "Teacher education",
+                            "Legal education"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Technical education",
+                        "topic": "AICTE",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2022-Q4",
+                        "question": "Nalanda University was located in:",
+                        "options": [
+                            "Uttar Pradesh",
+                            "Bihar",
+                            "Bengal",
+                            "Odisha"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Bihar",
+                        "topic": "Ancient universities",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2022-Q5",
+                        "question": "The Kothari Commission (1964) emphasized:",
+                        "options": [
+                            "Vocational education",
+                            "Science education",
+                            "Education for national development",
+                            "All"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Education for national development",
+                        "topic": "Education commissions",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2023": {
+                "session": "March 2023",
+                "questions": [
+                    {
+                        "q_id": "P1-U10-2023-Q1",
+                        "question": "Which is NOT a feature of NEP 2020?",
+                        "options": [
+                            "Multidisciplinary education",
+                            "Rigid subject boundaries",
+                            "Multiple entry-exit",
+                            "Holistic development"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Rigid subject boundaries",
+                        "topic": "NEP 2020",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2023-Q2",
+                        "question": "Deemed to be University status is granted by:",
+                        "options": [
+                            "State government",
+                            "UGC",
+                            "AICTE",
+                            "NAAC"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "UGC",
+                        "topic": "UGC",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2023-Q3",
+                        "question": "The National Education Policy before 2020 was of:",
+                        "options": [
+                            "1968",
+                            "1986",
+                            "1992",
+                            "2005"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "1986",
+                        "topic": "NEP history",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2023-Q4",
+                        "question": "NCTE regulates:",
+                        "options": [
+                            "Engineering colleges",
+                            "Teacher education",
+                            "Medical colleges",
+                            "Law colleges"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Teacher education",
+                        "topic": "NCTE",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2023-Q5",
+                        "question": "Vikramashila University was founded by:",
+                        "options": [
+                            "Ashoka",
+                            "Dharmapala",
+                            "Harsha",
+                            "Chandragupta"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Dharmapala",
+                        "topic": "Ancient universities",
+                        "difficulty": "Medium"
+                    }
+                ]
+            },
+            "2024": {
+                "session": "June 2024",
+                "questions": [
+                    {
+                        "q_id": "P1-U10-2024-Q1",
+                        "question": "HECI proposed in NEP 2020 stands for:",
+                        "options": [
+                            "Higher Education Council of India",
+                            "Higher Education Commission of India",
+                            "Both",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Higher Education Commission of India",
+                        "topic": "NEP 2020",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U10-2024-Q2",
+                        "question": "NAAC grading system includes:",
+                        "options": [
+                            "Only A, B, C",
+                            "A++, A+, A, B++, B+, B, C, D",
+                            "Only pass/fail",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "A++, A+, A, B++, B+, B, C, D",
+                        "topic": "NAAC",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2024-Q3",
+                        "question": "Which is a Central University?",
+                        "options": [
+                            "Delhi University",
+                            "JNU",
+                            "Both",
+                            "None"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "Both",
+                        "topic": "Central universities",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2024-Q4",
+                        "question": "The National Curriculum Framework (NCF) 2005 was for:",
+                        "options": [
+                            "Higher education",
+                            "School education",
+                            "Both",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "School education",
+                        "topic": "NCF",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2024-Q5",
+                        "question": "Distance education in India is regulated by:",
+                        "options": [
+                            "UGC-DEB",
+                            "AICTE",
+                            "NCTE",
+                            "NAAC"
+                        ],
+                        "correct_answer": 0,
+                        "correct_answer_text": "UGC-DEB",
+                        "topic": "Distance education",
+                        "difficulty": "Easy"
+                    }
+                ]
+            },
+            "2025": {
+                "session": "January 2025",
+                "questions": [
+                    {
+                        "q_id": "P1-U10-2025-Q1",
+                        "question": "NEP 2020 envisions transforming HEIs into large multidisciplinary universities by:",
+                        "options": [
+                            "2030",
+                            "2035",
+                            "2040",
+                            "2040"
+                        ],
+                        "correct_answer": 2,
+                        "correct_answer_text": "2040",
+                        "topic": "NEP 2020",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2025-Q2",
+                        "question": "The main function of UGC is:",
+                        "options": [
+                            "Only funding",
+                            "Coordination, determination and maintenance of standards",
+                            "Only examination",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Coordination, determination and maintenance of standards",
+                        "topic": "UGC",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2025-Q3",
+                        "question": "Which commission recommended 6% of GDP for education?",
+                        "options": [
+                            "Radhakrishnan",
+                            "Kothari",
+                            "National Policy on Education",
+                            "None"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Kothari",
+                        "topic": "Education commissions",
+                        "difficulty": "Medium"
+                    },
+                    {
+                        "q_id": "P1-U10-2025-Q4",
+                        "question": "A university established by an Act of Parliament is:",
+                        "options": [
+                            "State University",
+                            "Central University",
+                            "Deemed University",
+                            "Private University"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "Central University",
+                        "topic": "University types",
+                        "difficulty": "Easy"
+                    },
+                    {
+                        "q_id": "P1-U10-2025-Q5",
+                        "question": "The National Digital Library is hosted by:",
+                        "options": [
+                            "UGC",
+                            "INFLIBNET",
+                            "IIT",
+                            "NTA"
+                        ],
+                        "correct_answer": 1,
+                        "correct_answer_text": "INFLIBNET",
+                        "topic": "Digital library",
+                        "difficulty": "Easy"
+                    }
+                ]
+            }
+        }
+    }
+]
